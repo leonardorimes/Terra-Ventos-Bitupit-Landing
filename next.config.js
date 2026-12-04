@@ -3,6 +3,14 @@ const nextConfig = {
   // Configurações básicas
   compress: true,
 
+  // Novo site estático de Bitupitá: a raiz serve public/home.html (imagens em public/assets).
+  // Para voltar à página antiga (src/app/page.tsx), remova este bloco.
+  async rewrites() {
+    return {
+      beforeFiles: [{ source: "/", destination: "/home.html" }],
+    };
+  },
+
   // Headers para vídeos otimizados
   async headers() {
     return [

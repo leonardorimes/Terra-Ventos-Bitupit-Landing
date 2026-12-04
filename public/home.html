@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitupitá Pé na Areia</title>
+<meta name="description" content="Lotes pé na areia em Bitupitá, vila de pescadores no litoral oeste do Ceará. 5.238 m² de frente para o mar, a 10 minutos de Curimãs. Oferecimento Terra Ventos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Bitupitá Pé na Areia">
+<meta property="og:description" content="Lotes pé na areia numa vila de pescadores do litoral oeste do Ceará. Oferecimento Terra Ventos.">
+<meta property="og:image" content="https://bitupita.com/assets/hero.webp">
+<meta property="og:url" content="https://bitupita.com/">
+<link rel="canonical" href="https://bitupita.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Julius+Sans+One&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 700px)">
+<style>
+/* Plano: areia como chão, azul-noite da marca como tinta, palha e verde-mar como acentos.
+   Títulos em Alta (caixa alta, respirada), manuscrito em Snell Roundhand, texto em Jost.
+   Layout: faixas largas alternando areia e noite, fotos grandes com profundidade no scroll. */
+@font-face{font-family:"Alta";src:local("Alta"),local("Alta Regular"),local("Alta-Regular"),url("assets/fonts/Alta-Regular.woff2") format("woff2");font-display:swap}
+:root{
+  --areia:#EFE7DA; --areia-2:#E3D6C2; --espuma:#FAF6EE;
+  --noite:#142431; --noite-2:#1C3142;
+  --palha:#C39A5B; --palha-clara:#E2C792; --barro:#7A4F26;
+  --mar:#2C5C5A; --mangue:#7FA08E;
+  --tinta-suave:#5A5145; --linha:rgba(20,36,49,.16);
+  --display:"Alta","Julius Sans One","Jost",sans-serif;
+  --script:"Snell Roundhand","Pinyon Script","Apple Chancery",cursive;
+  --texto:"Jost","Helvetica Neue",Arial,sans-serif;
+  --gutter:clamp(20px,5vw,72px); --max:1240px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--areia);color:var(--noite);font-family:var(--texto);font-weight:300;font-size:18px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.08em;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:2px solid var(--palha);outline-offset:3px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.eyebrow{font-family:var(--texto);font-weight:500;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--barro)}
+.script{font-family:var(--script);text-transform:none;letter-spacing:0;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border:1px solid var(--noite);border-radius:2px;background:var(--noite);color:var(--areia);font-family:var(--texto);font-weight:500;font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--mar);border-color:var(--mar)}
+.btn.linha{background:transparent;color:var(--noite)}
+.btn.linha:hover{background:var(--noite);color:var(--areia)}
+.btn.clara{background:var(--areia);color:var(--noite);border-color:var(--areia)}
+.btn.clara:hover{background:var(--palha-clara);border-color:var(--palha-clara)}
+.btn.linha-clara{background:transparent;color:var(--areia);border-color:rgba(239,231,218,.6)}
+.btn.linha-clara:hover{background:var(--areia);color:var(--noite)}
+.btn svg{width:18px;height:18px;flex:none}
+.ilus{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.trancado{height:18px;background:
+  repeating-linear-gradient(45deg,transparent 0 6px,rgba(122,79,38,.38) 6px 7px,transparent 7px 13px),
+  repeating-linear-gradient(-45deg,transparent 0 6px,rgba(122,79,38,.38) 6px 7px,transparent 7px 13px),
+  var(--palha-clara)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+[data-speed]{will-change:transform}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .12 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Ilustrações em traço, usadas ao longo da página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-canoa" viewBox="0 0 240 200">
+      <path d="M24 148c34 12 154 14 192-6-8 22-26 34-48 36H76c-24-2-42-12-52-30z"/>
+      <path d="M40 160c44 8 110 8 158-4"/>
+      <path d="M114 150V22"/>
+      <path d="M114 26c38 24 66 62 80 108-28 7-56 9-80 9"/>
+      <path d="M114 56c-22 26-38 54-48 84 16 3 32 4 48 4"/>
+      <path d="M138 70c12 18 20 38 26 60M92 92c-6 14-10 28-12 44"/>
+      <path d="M114 22l14-6"/>
+      <path d="M6 190c14-6 26-6 40 0s26 6 40 0 26-6 40 0 26 6 40 0 26-6 40 0 20 4 28 2"/>
+    </symbol>
+    <symbol id="i-curral" viewBox="0 0 340 180">
+      <path d="M22 132V70M46 132V58M70 132V50M94 132V44M118 132V40M142 132V38M166 132V38M190 132V40M214 132V46M238 132V54M262 132V64M286 132V78M310 132V94"/>
+      <path d="M22 84c40-22 84-32 130-32 60 0 112 16 158 50"/>
+      <path d="M22 108c42-18 86-26 130-26 58 0 110 14 158 42"/>
+      <path d="M34 96l12-8M58 86l12-6M82 80l12-5M106 76l12-3M130 74h12M154 74l12 1M178 76l12 3M202 80l12 5M226 88l12 6M250 98l12 7M274 110l12 8"/>
+      <path d="M6 150c14-6 26-6 40 0s26 6 40 0 26-6 40 0 26 6 40 0 26-6 40 0 26 6 40 0 26-6 40 0"/>
+      <path d="M30 168c12-5 22-5 34 0s22 5 34 0M150 168c12-5 22-5 34 0s22 5 34 0 22-5 34 0"/>
+    </symbol>
+    <symbol id="i-leque" viewBox="-30 -30 60 60">
+      <path d="M0 0L-24-10M0 0L-20-18M0 0L-12-24M0 0L0-27M0 0L12-24M0 0L20-18M0 0L24-10"/>
+    </symbol>
+    <symbol id="i-carnauba" viewBox="0 0 200 320">
+      <path d="M96 312c2-70 4-140 4-196M108 312c0-70-2-140-4-196"/>
+      <path d="M97 280h10M98 250h9M98 220h8M99 190h7M99 160h6M100 134h5"/>
+      <path d="M102 118c-18-18-36-28-58-32M102 118c-8-26-22-46-40-62M102 118c0-30 0-52-4-78M102 118c12-26 26-44 46-58M102 118c22-14 40-22 62-24M102 118c-22 0-40 4-60 14M102 118c22 2 38 8 56 20"/>
+      <use href="#i-leque" x="14" y="56" width="60" height="60" transform="rotate(-62 44 86)"/>
+      <use href="#i-leque" x="32" y="26" width="60" height="60" transform="rotate(-34 62 56)"/>
+      <use href="#i-leque" x="68" y="10" width="60" height="60" transform="rotate(-6 98 40)"/>
+      <use href="#i-leque" x="118" y="30" width="60" height="60" transform="rotate(34 148 60)"/>
+      <use href="#i-leque" x="134" y="64" width="60" height="60" transform="rotate(66 164 94)"/>
+      <use href="#i-leque" x="12" y="102" width="60" height="60" transform="rotate(-104 42 132)"/>
+      <use href="#i-leque" x="128" y="108" width="60" height="60" transform="rotate(112 158 138)"/>
+    </symbol>
+    <symbol id="i-peixe" viewBox="0 0 120 50">
+      <path d="M8 25c18-18 50-22 76-6l24-13c-5 12-5 26 0 38L84 31C58 47 26 43 8 25z"/>
+      <path d="M30 25h.5M44 14c6 6 6 16 0 22"/>
+    </symbol>
+    <symbol id="i-vento" viewBox="0 0 160 40">
+      <path d="M4 12c16-10 28 10 44 0s28 10 44 0 28 10 44 0 12-4 20-2M24 30c14-8 24 8 38 0s24 8 38 0 22 6 32 2"/>
+    </symbol>
+    <symbol id="i-kite" viewBox="0 0 160 160">
+      <path d="M22 62C40 22 108 10 142 44c-34-10-90 0-120 18z"/>
+      <path d="M52 40l8 14M84 30l4 14M114 32l-2 12"/>
+      <path d="M22 62l64 84M142 44L90 146M82 50l6 96"/>
+      <path d="M80 148h16"/>
+    </symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3.500 20.500l1.300-4.300A8.500 8.500 0 1 1 8 19.300z"/>
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M9 8.500c.200 3.400 2.600 5.800 6 6.300"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= NAVEGAÇÃO ================= -->
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px;max-width:none}
+.nav .logo{position:relative;display:block;width:132px;height:45px;flex:none}
+.nav .logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s}
+.nav .logo .escura{opacity:0}
+.nav ul{display:flex;gap:clamp(18px,2.6vw,40px);list-style:none;margin:0;padding:0}
+.nav ul a{font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--areia);padding:14px 0;transition:color .4s}
+.nav ul a:hover{color:var(--palha-clara)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:12px;background:transparent;border-color:rgba(239,231,218,.6);color:var(--areia)}
+.nav .btn:hover{background:var(--areia);color:var(--noite)}
+.nav.solida{background:rgba(239,231,218,.94);box-shadow:0 1px 0 var(--linha);backdrop-filter:blur(10px)}
+.nav.solida .logo .clara{opacity:0}.nav.solida .logo .escura{opacity:1}
+.nav.solida ul a{color:var(--noite)}.nav.solida ul a:hover{color:var(--barro)}
+.nav.solida .btn{border-color:var(--noite);color:var(--noite)}
+.nav.solida .btn:hover{background:var(--noite);color:var(--areia)}
+@media (max-width:900px){.nav ul{display:none}.nav .wrap{height:68px}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Terra Ventos, voltar ao início">
+      <img class="clara" src="assets/logo-terra-ventos-branco.png" alt="Terra Ventos" width="647" height="219">
+      <img class="escura" src="assets/logo-terra-ventos.png" alt="" width="647" height="219">
+    </a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#lugar">O lugar</a></li>
+        <li><a href="#terreno">O terreno</a></li>
+        <li><a href="#lotes">Lotes e valores</a></li>
+        <li><a href="#valorizacao">Valorização</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="https://wa.me/5585985572807?text=Ol%C3%A1!%20Vim%20pelo%20site%20bitupita.com%20e%20quero%20saber%20mais%20sobre%20os%20lotes.">
+      <svg aria-hidden="true"><use href="#i-zap"/></svg>WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- ================= ABERTURA ================= -->
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;max-height:1100px;overflow:hidden;background:var(--noite);color:var(--areia);display:flex;align-items:flex-end}
+.hero .foto{position:absolute;inset:-14% 0 -14% 0}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:respira 26s ease-in-out infinite alternate}
+@keyframes respira{from{transform:scale(1.02)}to{transform:scale(1.1)}}
+.hero .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,36,49,.5) 0%,rgba(20,36,49,.08) 34%,rgba(20,36,49,.2) 60%,rgba(20,36,49,.72) 100%)}
+.hero .conteudo{position:relative;z-index:3;width:100%;padding-bottom:clamp(120px,19vh,210px)}
+.hero .eyebrow{color:var(--areia);display:block;margin-bottom:18px;text-shadow:0 1px 14px rgba(20,36,49,.7)}
+.hero h1{font-size:clamp(50px,12.4vw,196px);letter-spacing:.06em;line-height:.92;margin-left:-.04em;text-shadow:0 2px 40px rgba(20,36,49,.35)}
+.hero .assinatura{display:block;font-size:clamp(40px,6.6vw,104px);line-height:1;color:var(--palha-clara);margin:-.16em 0 0 clamp(8px,24vw,360px);transform:rotate(-4deg);transform-origin:left center;text-shadow:0 2px 24px rgba(20,36,49,.5)}
+.hero .linha-fina{display:grid;grid-template-columns:minmax(0,520px) auto;justify-content:space-between;align-items:end;gap:32px;margin-top:clamp(22px,4vh,44px)}
+.hero p{font-size:clamp(17px,1.5vw,21px);line-height:1.55;max-width:520px;text-shadow:0 1px 18px rgba(20,36,49,.6)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.hero .dunas{position:absolute;left:-2%;right:-2%;bottom:-2px;z-index:2;width:104%;height:clamp(90px,15vw,210px)}
+.hero .dunas.fundo{z-index:1;bottom:18px;opacity:.55}
+.hero .canoa{position:absolute;z-index:2;right:clamp(16px,9vw,150px);bottom:clamp(96px,15vw,214px);width:clamp(84px,11vw,168px);color:var(--areia);opacity:.92;animation:balanco 7s ease-in-out infinite alternate;transform-origin:50% 90%}
+@keyframes balanco{from{rotate:-2.5deg}to{rotate:2.5deg}}
+.hero .role{position:absolute;z-index:4;left:50%;bottom:22px;translate:-50% 0;display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:500;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--noite);text-decoration:none}
+.hero .role i{width:1px;height:38px;background:var(--noite);transform-origin:top;animation:fio 2.4s ease-in-out infinite}
+@keyframes fio{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:760px){
+  .hero .linha-fina{grid-template-columns:1fr}
+  .hero h1{font-size:19vw}
+  .hero .assinatura{margin-left:22vw;font-size:12vw}
+  .hero .canoa{bottom:auto;top:96px;right:20px}
+  .hero .conteudo{padding-bottom:118px}
+}
+</style>
+<section class="hero" id="topo" data-host>
+  <div class="foto" data-speed="-0.32">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/hero-m.webp">
+      <img src="assets/hero.webp" alt="Vista aérea de Bitupitá: canoas de pesca ancoradas no mar em frente à vila" width="2400" height="1350" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="veu"></div>
+  <svg class="canoa ilus" data-speed="0.18" viewBox="0 0 240 200" aria-hidden="true"><use href="#i-canoa"/></svg>
+  <svg class="dunas fundo" data-speed="0.1" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#E3D6C2" d="M0 120c120-50 260-70 420-40s270 60 430 30 300-90 590-30v120H0z"/></svg>
+  <svg class="dunas" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#EFE7DA" d="M0 150c160-60 330-30 520 0s330 40 520-10 280-40 400-10v70H0z"/></svg>
+  <div class="conteudo wrap" data-speed="0.12">
+    <span class="eyebrow">Barroquinha · Litoral oeste do Ceará</span>
+    <h1>Bitupitá</h1>
+    <span class="script assinatura">pé na areia</span>
+    <div class="linha-fina">
+      <p>5.238&nbsp;m² de frente para o mar, numa vila de pescadores a 10 minutos de Curimãs. Seu refúgio particular. Seu melhor investimento.</p>
+      <div class="acoes">
+        <a class="btn clara" href="#lotes">Conheça os lotes</a>
+        <a class="btn linha-clara" href="https://wa.me/5585985572807?text=Ol%C3%A1!%20Vim%20pelo%20site%20bitupita.com%20e%20quero%20saber%20mais%20sobre%20os%20lotes."><svg aria-hidden="true"><use href="#i-zap"/></svg>Falar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <a class="role" href="#lugar" aria-label="Rolar para a próxima seção">Role<i></i></a>
+</section>
+
+<!-- ================= O LUGAR ================= -->
+<style>
+.lugar{position:relative;padding:clamp(72px,11vw,160px) 0 clamp(64px,9vw,130px)}
+.lugar .manifesto{font-family:var(--display);text-transform:uppercase;letter-spacing:.07em;font-size:clamp(25px,3.9vw,58px);line-height:1.28;max-width:17em;margin:26px 0 0}
+.lugar .manifesto span{transition:opacity .25s linear}
+.lugar .manifesto em{font-family:var(--script);font-style:normal;text-transform:none;letter-spacing:0;color:var(--barro);font-size:1.3em;line-height:.8}
+.lugar .colagem{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);align-items:start;margin-top:clamp(56px,8vw,120px)}
+.lugar .texto{grid-column:1/span 3;display:flex;flex-direction:column;gap:22px;padding-top:clamp(0px,5vw,70px)}
+.lugar .texto p{color:var(--tinta-suave);max-width:34ch}
+.lugar .texto .ilus{width:clamp(120px,13vw,190px);height:auto;aspect-ratio:17/9;color:var(--barro)}
+.quadro{position:relative;overflow:hidden;margin:0;background:var(--areia-2)}
+.quadro img{position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover}
+.quadro figcaption{position:absolute;left:0;bottom:0;z-index:2;padding:10px 14px;background:var(--areia);font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.lugar .q1{grid-column:5/span 8;aspect-ratio:16/10}
+.lugar .q2{grid-column:4/span 4;aspect-ratio:5/4;margin-top:clamp(-130px,-8vw,-40px);z-index:2;box-shadow:0 0 0 clamp(8px,1vw,14px) var(--areia)}
+.lugar .q3{grid-column:9/span 4;aspect-ratio:4/5;margin-top:clamp(24px,4vw,64px)}
+.lugar .palmeira{position:absolute;right:clamp(-30px,1vw,30px);top:clamp(40px,6vw,90px);width:clamp(90px,12vw,190px);color:var(--palha);opacity:.75}
+@media (max-width:820px){
+  .lugar .colagem{grid-template-columns:1fr}
+  .lugar .texto,.lugar .q1,.lugar .q2,.lugar .q3{grid-column:1;margin-top:0;box-shadow:none}
+  .lugar .q3{aspect-ratio:5/4}
+  .lugar .palmeira{opacity:.35;top:20px}
+}
+</style>
+<section class="lugar" id="lugar" data-host>
+  <svg class="palmeira ilus" data-speed="-0.22" viewBox="0 0 200 320" aria-hidden="true"><use href="#i-carnauba"/></svg>
+  <div class="wrap">
+    <span class="eyebrow rv">O lugar</span>
+    <p class="manifesto" id="manifesto">Bitupitá ainda acorda com as canoas. Mar aberto, currais de pesca e uma praia inteira <em>sem pressa.</em> O litoral do Ceará como ele sempre foi.</p>
+    <div class="colagem">
+      <div class="texto rv">
+        <svg class="ilus" viewBox="0 0 340 180" aria-hidden="true"><use href="#i-curral"/></svg>
+        <p>Descubra o paraíso intocado do litoral cearense e garanta seu lugar neste destino exclusivo.</p>
+        <p>Uma vila de pescadores de verdade: rede no varal, canoa na areia e o vento chegando todo dia à mesma hora.</p>
+      </div>
+      <figure class="quadro q1 rv" data-host>
+        <img data-speed="-0.14" src="assets/terreno-barcos.webp" alt="Vegetação rasteira, cerca de estacas e canoas ancoradas no mar ao fundo" width="1400" height="716" loading="lazy">
+        <figcaption>Canoas em frente à praia</figcaption>
+      </figure>
+      <figure class="quadro q2 rv" data-host>
+        <img data-speed="-0.14" src="assets/mare-baixa.webp" alt="Telhado de palha e bancos de areia na maré baixa" width="1600" height="900" loading="lazy">
+        <figcaption>Palha, areia e maré baixa</figcaption>
+      </figure>
+      <figure class="quadro q3 rv d1" data-host>
+        <img data-speed="-0.14" src="assets/terreno-cerca.webp" alt="Cerca rústica de estacas sobre a vegetação, com o mar ao fundo" width="1400" height="865" loading="lazy">
+        <figcaption>Cerca de estaca, mar ao fundo</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="trancado" aria-hidden="true"></div>
+
+<!-- ================= DO ALTO (galeria horizontal) ================= -->
+<style>
+.pano{position:relative;background:var(--espuma)}
+.pano .fixo{padding:clamp(56px,8vw,110px) 0 clamp(48px,7vw,96px);overflow:hidden}
+.pano header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,4vw,52px)}
+.pano h2{font-size:clamp(28px,4.2vw,60px)}
+.pano header p{max-width:36ch;color:var(--tinta-suave)}
+.pano .trilho{display:flex;gap:clamp(16px,2.4vw,36px);padding:0 var(--gutter);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.pano figure{position:relative;flex:none;width:min(78vw,860px);margin:0;scroll-snap-align:center}
+.pano figure .moldura{overflow:hidden;aspect-ratio:16/10;background:var(--areia-2)}
+.pano figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.pano figure:hover img{transform:scale(1.04)}
+.pano figcaption{display:flex;align-items:baseline;gap:16px;padding-top:14px}
+.pano figcaption b{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:clamp(18px,1.8vw,24px)}
+.pano figcaption span{color:var(--tinta-suave);font-size:16px}
+.pano figcaption i{font-style:normal;font-weight:500;font-size:12px;letter-spacing:.2em;color:var(--barro);margin-left:auto;font-variant-numeric:tabular-nums}
+.pano .progresso{display:none}
+.fixa .pano header{margin-bottom:clamp(18px,3vh,40px)}
+.fixa .pano .fixo{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:112px 0 28px}
+.fixa .pano .trilho{overflow:visible;scroll-snap-type:none;will-change:transform}
+.fixa .pano figure{width:min(62vw,900px)}
+.fixa .pano figure .moldura{aspect-ratio:auto;height:min(50vh,540px)}
+.fixa .pano .progresso{display:block;height:1px;background:var(--linha);margin:26px var(--gutter) 0}
+.fixa .pano .progresso i{display:block;height:3px;margin-top:-1px;width:100%;background:var(--barro);transform-origin:left;transform:scaleX(0)}
+</style>
+<section class="pano" id="galeria" aria-label="Bitupitá vista do alto">
+  <div class="fixo">
+    <header class="wrap">
+      <div>
+        <span class="eyebrow">Do alto</span>
+        <h2>A vila, o vento<br>e o mar</h2>
+      </div>
+      <p>Continue rolando. A costa passa de lado, como quem caminha pela praia.</p>
+    </header>
+    <div class="trilho" id="trilho" tabindex="0" aria-label="Galeria de fotos aéreas">
+      <figure><div class="moldura"><img src="assets/enseada.webp" alt="Enseada de Bitupitá vista do alto, com dunas e coqueiros" width="1600" height="900" loading="lazy"></div><figcaption><b>A enseada</b><span>Dunas, coqueiros e mar aberto</span><i>01 / 05</i></figcaption></figure>
+      <figure><div class="moldura"><img src="assets/vila-canoas.webp" alt="Casas da vila e dezenas de canoas ancoradas no mar" width="1600" height="900" loading="lazy"></div><figcaption><b>A vila</b><span>Canoas ancoradas diante das casas</span><i>02 / 05</i></figcaption></figure>
+      <figure><div class="moldura"><img src="assets/kites.webp" alt="Faixa larga de areia com kites pousados perto da água" width="1600" height="900" loading="lazy"></div><figcaption><b>O vento</b><span>Seis meses constantes para kite e foil</span><i>03 / 05</i></figcaption></figure>
+      <figure><div class="moldura"><img src="assets/praia-vila.webp" alt="Praia de Bitupitá vista do mar para a vila" width="1600" height="900" loading="lazy"></div><figcaption><b>A praia</b><span>Areia larga, da vila até a arrebentação</span><i>04 / 05</i></figcaption></figure>
+      <figure><div class="moldura"><img src="assets/estrada.webp" alt="Estrada asfaltada cruzando dunas e mangue em direção à vila" width="1600" height="900" loading="lazy"></div><figcaption><b>O caminho</b><span>A estrada que chega à vila</span><i>05 / 05</i></figcaption></figure>
+    </div>
+    <div class="progresso" aria-hidden="true"><i id="progresso"></i></div>
+  </div>
+</section>
+
+<!-- ================= O TERRENO ================= -->
+<style>
+.terreno{position:relative;background:var(--noite);color:var(--areia);overflow:hidden}
+.terreno .fundo{position:absolute;inset:-16% 0;opacity:.34}
+.terreno .fundo img{width:100%;height:100%;object-fit:cover}
+.terreno .fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--noite) 0%,rgba(20,36,49,.55) 55%,rgba(20,36,49,.25) 100%)}
+.terreno .wrap{position:relative;padding-top:clamp(80px,11vw,160px);padding-bottom:clamp(80px,11vw,160px)}
+.terreno .eyebrow{color:var(--palha-clara)}
+.terreno h2{font-size:clamp(30px,4.6vw,66px);margin:14px 0 22px}
+.terreno .lead{max-width:44ch;font-size:clamp(18px,1.5vw,21px);color:#DCD2C1}
+.terreno .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,64px);margin-top:clamp(44px,6vw,84px);padding-top:clamp(28px,3vw,44px);border-top:1px solid rgba(239,231,218,.28)}
+.terreno .num b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(40px,6.4vw,96px);line-height:1;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+.terreno .num b small{font-family:var(--texto);font-weight:300;font-size:.3em;letter-spacing:.08em;margin-left:.3em}
+.terreno .num>span{display:block;margin-top:12px;font-weight:500;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--palha-clara)}
+.terreno .barra{display:flex;height:14px;margin-top:clamp(36px,5vw,60px);gap:3px}
+.terreno .barra i{display:block;height:100%}
+.terreno .barra .c{flex:3719;background:var(--palha)}
+.terreno .barra .r{flex:1067;background:var(--areia-2)}
+.terreno .barra .v{flex:453;background:var(--mangue)}
+.terreno .legenda{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-top:10px;font-size:14px;color:#C9BFAE}
+.terreno .kite{position:absolute;right:clamp(8px,6vw,110px);top:clamp(30px,6vw,90px);width:clamp(80px,11vw,170px);color:var(--palha-clara);opacity:.8}
+@media (max-width:720px){.terreno .numeros{grid-template-columns:1fr;gap:28px}.terreno .legenda{flex-direction:column;gap:2px}}
+</style>
+<section class="terreno" id="terreno" data-host>
+  <div class="fundo" data-speed="-0.2"><img src="assets/terreno-alto.webp" alt="" width="1600" height="900" loading="lazy"></div>
+  <svg class="kite ilus" data-speed="-0.3" viewBox="0 0 160 160" aria-hidden="true"><use href="#i-kite"/></svg>
+  <div class="wrap">
+    <span class="eyebrow rv">O terreno</span>
+    <h2 class="rv">O equilíbrio perfeito</h2>
+    <p class="lead rv d1">O espaço ideal para um projeto de vida, uma pousada de charme ou simplesmente para ver seu patrimônio crescer com frente mar livre.</p>
+    <div class="numeros">
+      <div class="num rv"><b><span data-count="5238">5.238</span><small>m²</small></b><span>Área total do levantamento</span></div>
+      <div class="num rv d1"><b><span data-count="3719">3.719</span><small>m²</small></b><span>Em dez lotes</span></div>
+      <div class="num rv d2"><b><span data-count="1520">1.520</span><small>m²</small></b><span>Rua interna e verde comum</span></div>
+    </div>
+    <div class="barra rv" role="img" aria-label="Divisão da área: 3.719 metros quadrados em lotes, 1.067 de rua interna e 453 de verde comum"><i class="c"></i><i class="r"></i><i class="v"></i></div>
+    <div class="legenda"><span>Lotes · 3.719 m²</span><span>Rua interna · 1.067 m²</span><span>Verde comum · 453 m²</span></div>
+  </div>
+</section>
+
+<!-- ================= LOTES E VALORES ================= -->
+<style>
+.lotes{padding:clamp(80px,11vw,160px) 0}
+.lotes .cab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(32px,4vw,56px)}
+.lotes h2{font-size:clamp(30px,4.6vw,66px);margin-top:12px}
+.lotes .cab p{max-width:44ch;color:var(--tinta-suave)}
+.planta{background:var(--espuma);border:1px solid var(--linha)}
+.planta .barra-planta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px clamp(14px,2vw,24px);border-bottom:1px solid var(--linha)}
+.planta .abas{display:flex;gap:6px}
+.planta .abas button{font:inherit;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;min-height:44px;padding:0 18px;border:1px solid var(--noite);border-radius:2px;background:transparent;color:var(--noite);cursor:pointer;transition:background .25s,color .25s}
+.planta .abas button[aria-selected="true"]{background:var(--noite);color:var(--areia)}
+.planta .legenda-planta{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--tinta-suave)}
+.planta .legenda-planta li{display:flex;align-items:center;gap:8px}
+.planta .legenda-planta i{width:14px;height:14px;border:1px solid rgba(20,36,49,.5);flex:none}
+.planta .tela{overflow-x:auto;padding:clamp(8px,1.5vw,20px)}
+.planta .tela svg{display:block;width:100%;min-width:860px;height:auto}
+.planta .tela[hidden]{display:none}
+.planta text{font-family:var(--texto)}
+.planta .lt{fill:#CFE1D6;stroke:var(--mar);stroke-width:1;stroke-linejoin:round;cursor:pointer;outline:none;transition:fill .25s}
+.planta .lt.ativo,.planta .lt:focus-visible{fill:var(--palha-clara)}
+.planta .lt[data-status="reservado"]{fill:#EBD9B4}
+.planta .lt[data-status="vendido"]{fill:#DDD3C5;stroke-dasharray:4 3}
+.planta .p2d .cs{stroke:#142431;stroke-width:.8}
+.planta .p2d .c1{fill:#D4AE72}.planta .p2d .c2{fill:#B0714A}
+.planta .cn{fill:none;stroke:#7A4F26;stroke-width:.6;opacity:.3;pointer-events:none}
+.planta .eixo{fill:none;stroke:#FAF6EE;stroke-width:1.3;stroke-dasharray:6 6;pointer-events:none}
+.planta .cs3{cursor:pointer}
+.planta .nota{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:12px clamp(14px,2vw,24px) 16px;border-top:1px solid var(--linha);font-size:14px;color:var(--tinta-suave)}
+.planta .nota span{max-width:86ch}
+.planta .nota button{font:inherit;font-weight:500;color:var(--barro);background:none;border:0;border-bottom:1px solid currentColor;padding:8px 0 2px;cursor:pointer;white-space:nowrap}
+.tabela-box{overflow-x:auto;margin-top:clamp(36px,5vw,64px)}
+.tabela{width:100%;min-width:560px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tabela caption{caption-side:top;text-align:left;font-weight:500;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--barro);padding-bottom:14px}
+.tabela th{font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:left;color:var(--tinta-suave);padding:0 12px 12px;border-bottom:1px solid var(--noite)}
+.tabela th:last-child,.tabela td:last-child{text-align:right}
+.tabela td{padding:16px 12px;border-bottom:1px solid var(--linha);transition:background .25s;cursor:default}
+.tabela td:first-child{font-family:var(--display);font-size:22px;letter-spacing:.06em;white-space:nowrap}
+.tabela td:last-child{font-weight:400;font-size:clamp(19px,1.9vw,25px);white-space:nowrap}
+.tabela td:last-child small{font-weight:300;font-size:.62em;color:var(--tinta-suave);margin-right:.35em}
+.tabela tr.ativo td{background:var(--areia-2)}
+.tabela .selo{display:none;margin-left:12px;padding:3px 9px;border-radius:2px;font-family:var(--texto);font-weight:500;font-size:10px;letter-spacing:.16em;text-transform:uppercase;vertical-align:middle}
+.tabela tr[data-status="reservado"] .selo{display:inline-block;background:var(--palha-clara);color:var(--noite)}
+.tabela tr[data-status="vendido"] .selo{display:inline-block;background:var(--noite);color:var(--areia)}
+.tabela tr[data-status="vendido"] td:last-child{text-decoration:line-through;color:var(--tinta-suave)}
+.lotes .rodape{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:26px}
+.lotes .rodape small{font-size:14px;color:var(--tinta-suave);max-width:70ch}
+dialog.luz{border:0;padding:0;background:var(--espuma);width:min(94vw,1100px);max-height:94vh}
+dialog.luz::backdrop{background:rgba(20,36,49,.78)}
+dialog.luz img{width:100%;height:auto;max-height:76vh;object-fit:contain;background:#fff}
+dialog.luz form{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;font-size:14px}
+dialog.luz button{font:inherit;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:12px;background:none;border:1px solid var(--noite);padding:10px 16px;cursor:pointer;color:var(--noite)}
+</style>
+<section class="lotes" id="lotes">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <span class="eyebrow rv">Lotes e valores</span>
+        <h2 class="rv">Dez lotes,<br>da rua até a areia</h2>
+      </div>
+      <p class="rv d1">Estudo de implantação desenhado sobre o levantamento planialtimétrico de 27/01/2026. Lotes maiores na frente, casas no lado oeste, o mais alto do terreno, e uma rua interna pela divisa leste até a praia.</p>
+    </div>
+    <div class="planta rv">
+      <div class="barra-planta">
+        <div class="abas" role="tablist" aria-label="Modo de visualização da implantação">
+          <button type="button" role="tab" id="aba-2d" aria-controls="vista-2d" aria-selected="true">Planta 2D</button>
+          <button type="button" role="tab" id="aba-3d" aria-controls="vista-3d" aria-selected="false">Vista 3D</button>
+        </div>
+        <ul class="legenda-planta" aria-label="Legenda">
+          <li><i style="background:#D4AE72"></i>Casa térrea</li>
+          <li><i style="background:#B0714A"></i>Casa de 2 andares</li>
+          <li><i style="background:#DCC7A2"></i>Rua interna</li>
+          <li><i style="background:#C4D3BB"></i>Verde comum</li>
+        </ul>
+      </div>
+      <div class="tela" id="vista-2d" role="tabpanel" aria-labelledby="aba-2d" tabindex="0">
+<svg class="p2d" viewBox="0 0 1276 380" role="group" aria-label="Planta 2D do estudo de implantação: dez lotes, rua interna junto à divisa leste e casas no lado oeste. Praia à direita.">
+<rect x="1190" y="20" width="66" height="316" fill="#BFD8D2"/>
+<path d="M1118.3 20H1190c-5 22 5 38 0 60s-5 44 0 66 5 44 0 66-5 44 0 124H1118.3z" fill="#EBDCC3"/>
+<g class="ilus" style="color:#2C5C5A" opacity=".65"><path d="M1208 106c4-3 4 3 8 0s4 3 8 0M1208 214c4-3 4 3 8 0s4 3 8 0"/></g>
+<rect x="26" y="20" width="42.2" height="316" fill="#E0D2BA"/>
+<polygon points="70.6,204 77.3,263.8 221.6,253.4 227.5,300.7 650.3,267.8 1111.1,212.8 1096.1,58 320,58 206,89 214.5,193.9" fill="#F3ECDF" stroke="none"/>
+<polygon points="70.6,204 77.3,263.8 221.6,253.4 320,293.5 650.3,267.8 1016,224.1 1016,188.1 650.3,231.8 320,257.5 214.5,193.9" fill="#DCC7A2"/>
+<polygon points="221.6,253.4 227.5,300.7 320,293.5" fill="#C4D3BB"/><polygon points="1016,58 1016,188.1 1016,224.1 1111.1,212.8 1096.1,58" fill="#C4D3BB"/>
+<circle cx="1056.8" cy="175.6" r="31.2" fill="#DCC7A2"/>
+<polygon class="lt" data-lot="1" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 1, 335 metros quadrados" points="295.8,64.6 206,89 214.5,193.9 295.8,242.9"/>
+<polygon class="lt" data-lot="2" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 2, 343 metros quadrados" points="320,58 295.8,64.6 295.8,242.9 320,257.5 359.3,254.5 359.3,58"/>
+<polygon class="lt" data-lot="3" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 3, 351 metros quadrados" points="359.3,254.5 424.4,249.4 424.4,58 359.3,58"/>
+<polygon class="lt" data-lot="4" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 4, 360 metros quadrados" points="424.4,249.4 493.1,244.1 493.1,58 424.4,58"/>
+<polygon class="lt" data-lot="5" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 5, 368 metros quadrados" points="493.1,244.1 565.4,238.4 565.4,58 493.1,58"/>
+<polygon class="lt" data-lot="6" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 6, 376 metros quadrados" points="565.4,238.4 641.7,232.5 641.7,58 565.4,58"/>
+<polygon class="lt" data-lot="7" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 7, 384 metros quadrados" points="641.7,232.5 650.3,231.8 723,223.1 723,58 641.7,58"/>
+<polygon class="lt" data-lot="8" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 8, 392 metros quadrados" points="723,223.1 811.3,212.6 811.3,58 723,58"/>
+<polygon class="lt" data-lot="9" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 9, 401 metros quadrados" points="811.3,212.6 908.3,201 908.3,58 811.3,58"/>
+<polygon class="lt" data-lot="10" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 10, 409 metros quadrados" points="908.3,201 1016,188.1 1016,58 908.3,58"/>
+<g fill="none" stroke="#7A4F26" stroke-width=".7" opacity=".32" pointer-events="none">
+<polyline points="1075,58 1070.9,64 1070,67 1069.6,70 1068.8,76 1069.5,82 1070,83.9 1071.6,88 1076,92.8 1076.5,94 1077.7,100 1078.1,106 1076,111.2 1075.5,112 1073.5,118 1071.9,124 1071.1,130 1070.4,136 1070,142 1070,142 1068.1,148 1065.2,154 1070,156.3 1072,154 1076,153 1077.9,154 1082,156.1 1088,156.6 1091.3,160 1094,164.1 1094.4,166 1094,170.2 1093.5,172 1089.7,178 1088,182.7 1086.8,184 1082,190 1082,190 1076,194.7 1075.1,196 1071.6,202 1076,205.9 1077.2,208 1076,209.6 1071.9,214 1070,216.9"/>
+<polyline points="1058.7,214 1061.1,208 1058,205.1 1057.1,202 1058,199.1 1059.9,196 1063.4,190 1064,184 1061.7,178 1058,172.8 1056.5,172 1052,168.9 1047.2,166 1046,164.8 1040,160.8 1038.6,160 1034,159 1029,160 1028,160.4 1022,160.5 1019.9,166 1016,169.9 1014.2,172 1010,174.1 1006.7,178 1004,182.4 1003,184 1000.6,190 999,196 998,198.3 996.4,202 996.4,208 994.2,214 992,217.5 990.9,220 988.3,226"/>
+<polyline points="983.2,226 980,223.6 974,221.5 968,220.9 962,225.8"/>
+<polyline points="1042.3,58 1042.3,64 1040.9,70 1040.7,76 1040.7,82 1040,84.4 1039.1,88 1036.1,94 1034,96.4 1030.7,100 1028,105.4 1027.4,106 1022,109.3 1016,108.7 1014.4,106 1010,105.2 1009,106 1008.9,112 1010,114.7 1011.9,118 1011.4,124 1010,128.1 1009.2,130 1004,135.3 1003.5,136 999.6,142 998,144.4 994.8,148 992,149.7 986,153.9 985.9,154 983.7,160 983.6,166 982.3,172 980,174.8 976.2,178 974,181.1 972.1,184 969.4,190 969.2,196 968,199.9 962,201.2 956.1,196 956,196 950,195.8 949.5,196 944,198.8 938,200.4 934.5,202 932,203.6 926,204.1 922.6,208 920,210.2 916.3,214 914,217.7 911.7,220 908,223.8 903.9,226 902,226.9 896,228.6 890,231.9 889.8,232 884,234 878,235 875,232 872,229.9 868.6,226 866,223.8 861.8,220 860,218.6 854.2,214 854,213.9 848,212.4 842,209.2 838.4,208 836,205.9 830,203.8 825.2,202 824,200.5 821.1,196 818,193.7 812,190 812,190 812,190 811.1,196 809.7,202 806,207.5 805.8,208 802.7,214 800,218.2 799,220 794,225.6 793.6,226 789.2,232 788,233 782,237.1 780.8,238 776,242.9 773.9,244 770,247.2 768.6,250" stroke-width="1.2"/>
+<polyline points="1011.3,58 1010,60.1 1008.9,64 1008.8,70 1008.4,76 1004,82 1004,82 1001.1,88 998,91.4 993.9,94 992,95 986.7,100 986,101.7 984.9,106 984.7,112 981.2,118 980.5,124 980,128.3 979.6,130 975.7,136 974,140 973.3,142 968,146.3 965.4,148 962,151 956,153.8 955.8,154 950,158.9 948.9,160 945.7,166 944,167.5 938,169.5 932,170.4 926,171.8 925.2,172 920,174.7 915.2,178 914,178.4 908,180.6 902,182.1 899.3,184 896,186.1 890,186.3 884,185.4 880.4,184 878,182.6 872,180.2 866,178.7 864.8,178 860,173.7 856.3,172 854,170.8 848.3,166 848,165.8 842.5,160 842,159.4 836,154.6 835.6,154 830,148.8 826.3,148 824,147.5 818,143.2 814.9,142 812,140.5 806,139.4 800,140.6 797.1,142 794,144.8 788,146.7 786.3,148 782,151 777.9,154 776,157.7 775.2,160 776,165.8 776,166 776,166.1 773.9,172 770,176 768.7,178 764,183.1 763.2,184 759.2,190 758,191.4 752.6,196 752,197.5 747.5,202 746,203.6 744.9,208 740,213 738.5,214 735.4,220 734,222.7 733,226 732.6,232 732.6,238 732.3,244 732.2,250 732.4,256"/>
+<polyline points="111,256 112.4,250 116,245.6 116.8,244 117.7,238 116,232.2 115.9,232 116,229.8 116.1,226 116.5,220 116.5,214 117.5,208 117.8,202"/>
+<polyline points="398.6,286 398,284.5 396.8,280 394.6,274 392,270.7 390.4,268 386.6,262 386,261.1 383.2,256 380,251.1 378.3,250 374,244.9 373.3,244 368,240.6 365.8,238 362,235.1 357.7,232 356,230.3 352.1,226 350,222.9 347.6,220 344.1,214 344,213.9 338,211.4 333.9,208 332,206.2 326,203.1 324.1,202 320,199.1 314,197.9 308,198.9 304.7,202 302,204.5 298.2,208 296,213.2 295.6,214 292.6,220 290.3,226 290,227.1 288.7,232 289.4,238 290,240.4 291.3,244 292.2,250 291.7,256 291.5,262 293,268 296,273.3 296.7,274 302,279.5 302.5,280 305,286 307.3,292"/>
+<polyline points="987.9,58 987.9,64 987.9,70 986,75.4 985.6,76 980.8,82 980,83.9 977.2,88 974.5,94 974,94.6 969.8,100 968,104.9 967.5,106 962.6,112 962,113.3 957.7,118 956,119.6 951.3,124 950,125.3 945.4,130 944,132.3 939.7,136 938,138.1 932,141.5 931.5,142 926,147 924.5,148 920,152.3 917,154 914,155.3 908,155.6 902,154.4 899.9,154 896,153 890,151.5 884,150.3 878,149.6 874.6,148 872,146.2 867.3,142 866,140.7 860.8,136 860,134.9 855.7,130 854,127.8 851.6,124 848,118.2 847.8,118 842,113.7 840.6,112 836.1,106 836,105.9 832.1,100 830,97.9 824,95.9 818,98.2 814.4,94 812,88 812,88 806,86 800,84.6 794,84 788,83.8 783.7,82 782,81.5 779.3,82 776,83.3 773.6,88 774,94 770,99.5 769.8,100 768.8,106 764.6,112 764,113.6 762.6,118 760.3,124 758,126.7 755.5,130 753.5,136 752,137.7 747.6,142 746,144 744.3,148 742,154 740,158.4 739.3,160 737.7,166 734,170.9 733.4,172 729.5,178 728.5,184 728.8,190 728,193.6 727.3,196 725.2,202 724.5,208 723.1,214 722,216.1 719,220 716,224.6 715,226 711,232 710,234.6 708.1,238 707.6,244 707.5,250 707.4,256"/>
+<polyline points="142.6,256 141.6,250 142.6,244 144.9,238 146,236.5 150.4,232 152,229.7 158,227.9 164,227.3 165.1,226 170,221 170.5,220 173.3,214 173.3,208 170.5,202 170,198.9"/>
+<polyline points="425.3,280 422,277.3 420.5,274 416,270.1 413.8,268 410,263 409.3,262 404,256.2 403.8,256 401.2,250 398,244.5 397.6,244 392,238.5 391.4,238 386.1,232 386,231.8 383.9,226 380,221.1 379.1,220 374.7,214 374,213.2 368.4,208 368,207.2 365.6,202 362.1,196 362,195.9 356,192 353.1,190 350,185.9 348.1,184 346.2,178 344.2,172 344,171.8 339,166 338,165.5 332.5,160 332,159.5 326,159.3 320,158.5 314,155.3 311.4,154 308,151.3 302,149.5 299.4,148 296,145.6 291.7,142 290,141 284,139.4 278,141.2 276.9,142 272,146 270,148 267.9,154 266,157.4 264.7,160 263.7,166 260.7,172 260,174 259.4,178 257.2,184 256.1,190 254.4,196 256.9,202 259.8,208 260,208.2 262.7,214 262.6,220 263.2,226 264.4,232 265.9,238 266,238.7 268.2,244 269.3,250 270.9,256 272,259.6 272.9,262 274.8,268 275.9,274 278,279 278.2,280 280.3,286 280.3,292"/>
+<polyline points="560,158.9 558.5,160 554,164 552.4,166 548.4,172 548.4,178 548,179.5 545,184 542,186.3 541.2,190 539.9,196 538.6,202 539.3,208 538.8,214 536,219.5 535.8,220 536,221.8 536.8,226 540.2,232 540.4,238 540.6,244 542,247.3 548,249.3 554,244 554,243.9 556.4,238 558,232 560,228.7 560.8,226 563.2,220 564,214 566,211 569.4,208 572,205.3 575.5,202 578,198.8 578.9,196 578.9,190 580.2,184 581,178 579.3,172 578,170.1 575.1,166 572,162.9 567.3,160 566,158.8 560,158.9"/>
+<polyline points="540.4,58 540.8,64 542,65.9 543.7,70 544.2,76 543.5,82 542,83.6 536,84.8 530,82.7 529.3,82 524,77.5 522,76 518.3,70 518,69.7 512,66.2 506,67.1 500,67.2 494,68.3 492.5,70 488,75.1 487.3,76 484.3,82 484.2,88 487.7,94 488,94.3 492.9,100 494,102.1 497,106 500,110.5 500.6,112 502.7,118 506,122.1 507.4,124 510.6,130 512,134.2 512.6,136 514.4,142 517.6,148 518,148.8 519.8,154 521,160 521.9,166 522.7,172 522,178 519,184 518,185.8 515.5,190 513.1,196 512,199.4 510.9,202 506.9,208 506,209.3 500,213.1 498.8,214 494.9,220 494,222.7 493.2,226 491.5,232 488.5,238 494,239.4 500,239.9 502.3,244 506,247.7 508.4,250 512,256 512,256 516.5,262 518,265.6 518.9,268 520.6,274"/>
+<polyline points="749,58 747.7,64 747,70 746,76 746,77.4 745.9,82 744.6,88 741.6,94 740,97 738.4,100 737.1,106 736.3,112 734,116.2 732.6,118 729.7,124 728,127.9 725.3,130 723,136 722,139.4 721.6,142 720.9,148 718.6,154 718.2,160 716,164.8 715.4,166 716,169.3 716.6,172 716,174 710,177.2 707.5,178 704,179 699.3,184 701.3,190 702.6,196 698,199.5 696.9,202 693.1,208 693.7,214 695,220 693.9,226 692.5,232 692,233.2 690.2,238 689.9,244 689.9,250 687.1,256 686,258.3 685.2,262"/>
+<polyline points="962.7,58 962,59.2 959.5,64 957.4,70 956,74.1 954.9,76 950,80.8 949.1,82 946,88 944,90.4 941.6,94 939.4,100 938,103.8 936.6,106 932,111.3 930.6,112 926,114.9 920,116.1 914,116.5 908,115.9 902,114.5 898.2,112 896,111.4 890,106.4 889.8,106 885.1,100 884,98.5 880.1,94 878,91.8 874.1,88 872,86.4 866,84.6 863.6,82 860,78.6 856.3,76 854,73.9 848,71.2 846.8,70 842,64.2 841.8,64 839.5,58"/>
+<polyline points="182.1,256 183.9,250 187.8,244 188,243.8 193.6,238 194,237.4 197.4,232 200,226.1 200,226 200.3,220 203.2,214 202.4,208 201.1,202 201,196"/>
+<polyline points="461.4,280 461.3,274 462.4,268 464,265.8 466.5,262 467.5,256 469.4,250 470,248.5 472.1,244 470,242 464,239.1 458.2,244 458,244.3 455.1,250 452,251.6 446,252.9 440,252.3 436.1,250 434,246.4 432.4,244 428,240.2 426.5,238 422,234 419.4,232 416,230.4 410,227.7 408.5,226 404,221.8 402.6,220 399.5,214 398,212.7 394.1,208 392,205.5 388.6,202 386,199.1 382.7,196 380,190.8 379.4,190 375,184 374,183.1 368,179 367.6,178 365.1,172 364.1,166 363.6,160 362,156.5 359.9,154 356,150.3 353.6,148 350.1,142 350,141.8 344,136.6 343.3,136 341.6,130 342.2,124 338,121 332,120.9 326,120.7 321.1,118 320,117.3 314.1,112 314,111.9 308,106.2 307.7,106 303,100 302,99.3 296,97.3 290,95.9 284,94.4 280.5,94 278,93.8 272,93.1 266,91.2 260,89.9 254,89.8 248,89.8 243.2,88 242,86.4 238.8,82"/>
+<polyline points="226.5,88 224,92 223.5,94 221.4,100 220,106 220.5,112 221.8,118 223.4,124 223.6,130 222.9,136 220.5,142 218,146.5 216.3,148 215.8,154 218,155.9 219.6,160 220.5,166 220,172 219.2,178 222.1,184 223.6,190 224,190.9 225.7,196 228.9,202 230,204.1 232.8,208 236,211.1 238.6,214 242,219.6 242.3,220 245.9,226 248,229.1 248.9,232 250.7,238 253,244 254,246 255,250 256.9,256 257.7,262 257.1,268 258,274 260,278.6 260.8,280 264.9,286 266,287.1 269.1,292"/>
+<polyline points="577.7,268 578,264.1 578.4,262 581,256 580.8,250 582.1,244 584,241 586.9,238 590,233.3 590.8,232 592.8,226 594.5,220 595.6,214 596,213 597.6,208 600,202 602,199 603.1,196 604.2,190 603.9,184 602,178.3 601.9,178 602,177.7 603.8,172 604.7,166 604.3,160 603.9,154 603.3,148 602.4,142 602,140.5 600,136 597.2,130 596,125.3 595.7,124 594.5,118 592.6,112 590.8,106 590,101.3 589.7,100 589.1,94 586,88 585.7,82 589.4,76 590,75.3 591.3,70 590.3,64 590,63.3 584,58.8 583.6,58"/>
+<polyline points="482,237.1 479.6,238 482,239.7 486.8,238 482,237.1"/>
+<polyline points="447.8,58 446.5,64 447.6,70 447.5,76 446,79.5 445.1,82 442.9,88 441,94 440,98.9 439.8,100 436.4,106 434,110.5 433.6,112 431.1,118 430.9,124 434,127 440,127.1 446,127 452,129.1 458,127.7 464,126.6 470,127.3 476,127.5 482,129.3 482.9,130 488,136 488,136.3 488.8,142 490.2,148 491.7,154 492.2,160 492.2,166 494,170.6 494.8,172 495,178 494,183.8 493.9,184 489,190 488,191.7 485.6,196 482,199.5 476,201.9 475.8,202 470,203.7 464,206.9 462.3,208 458,211.2 453.8,214 452,215.6 446,217.7 440,216.8 434,214.3 430.6,214 428,213.9 422,211.1 418.7,208 416,204 413.3,202 410,200.8 404,197.3 402.7,196 399,190 398,186.9 396.8,184 393.2,178 392,176.7 387.6,172 386,169.6 383.7,166 380,160.1 380,160 378.3,154 378,148 379.7,142 378.7,136 379.7,130 379.6,124 376.3,118 376.4,112 375.7,106 374,101.9 373.2,100 370.4,94 368,91.5 366.3,88 362,85 356,82.3 351.6,82 350,81.8 344,78.4 342.1,76 340.1,70 338.7,64 338,61.7 337.1,58"/>
+<polyline points="720.2,58 717.6,64 718.3,70 718.6,76 716.3,82 716,83.5 715.2,88 712.5,94 710,97.5 707.4,100 704,105 703.1,106 700.4,112 698,115.5 696.7,118 694.4,124 693.8,130 692.5,136 692,136.8 689.4,142 686.4,148 686,148.7 682.2,154 680,156 677.4,160 674,163.5 672.6,166 672.1,172 672.3,178 670.7,184 670,190 668,195.7 667.8,196 666.2,202 663.7,208 663.7,214 665.2,220 665.3,226 668,231 668.9,232 674,236.9 674.8,238 676.6,244 677.1,250 676.7,256 677,262"/>
+<polyline points="926.3,58 926.5,64 926,64.7 924.7,70 920,75.1 918.9,76 914,77.9 908,77.7 905.3,76 902,70.2 901.8,70 898.3,64 896,62.3 890,58.8 889.4,58"/>
+<polyline points="625,268 621.2,262 620,260.1 618.8,256 619.8,250 620,244 620,243.9 623.2,238 626,233.8 626.4,232 628.2,226 632,220.2 632.1,220 632,219.1 630.6,214 629.1,208 627.3,202 626.5,196 626,193.8 625.1,190 622.7,184 622.7,178 621.6,172 620.2,166 620.1,160 620,157.9 619.9,154 618.8,148 616.3,142 614,136.8 613.7,136 613.3,130 611.8,124 608,118 608,117.6 607.9,112 608,110.2 608.4,106 609,100 608.4,94 608.1,88 608,87.6 606.2,82 605.8,76 604.5,70 603.6,64 603.5,58"/>
+<polyline points="418.7,58 420.3,64 417.1,70 416,71.3 410,72.7 404,73.5 398,71.9 397.2,70 395.5,64 393.6,58" stroke-width="1.2"/>
+<polyline points="699.9,58 699,64 698,66.5 696.4,70 693,76 692,78.5 689.9,82 687.2,88 686,92 684.9,94 680,99.1 679.2,100 674.2,106 674,106.2 670,112 668,115.9 666.5,118 662,122.5 658.9,124 656,125.4 650,128.7 644,127.8 638,125.3 636.3,124 632.2,118 632,117.6 630.5,112 631.6,106 626,100.7 625.3,100 620.7,94 620,90.5 619.8,88 619.1,82 615.9,76 614,72.8 613.1,70 612.2,64 611.9,58" stroke-width="1.2"/>
+<polyline points="416,135.8 416.3,136 422,138.2 428,141.6 428.8,142 434,144.8 440,145.2 446,146.6 451.5,148 452,148.2 458,149.9 464,150.4 470,152.1 472.7,154 472.8,160 474.4,166 472.7,172 470,174.6 465.8,178 464,180.3 460.9,184 458,185.5 452,187.5 446,188.5 440,187.9 434,186.7 428,185.3 424.4,184 422,182.8 416,178.8 414.9,178 410,173.3 408.6,172 404.6,166 406.3,160 406.3,154 406.7,148 406.6,142 410,138.6 415.5,136 416,135.8" stroke-width="1.2"/>
+</g>
+<polyline points="74,233.9 218.1,223.7 320,275.5 650.3,249.8 1016,206.1" fill="none" stroke="#FAF6EE" stroke-width="1.4" stroke-dasharray="7 7" pointer-events="none"/>
+<g pointer-events="none">
+<polygon points="236,158 270.8,158 270.8,196.4 236,196.4" fill="#E6D7BC"/><polygon points="244.4,171.2 262.4,171.2 262.4,190.4 244.4,190.4" fill="#8FC1C7"/>
+<rect class="cs c2" x="232.4" y="95" width="42" height="63"/>
+<path d="M232.4 95l21 21V137l-21 21M274.4 95l-21 21M274.4 158l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="263" y="212.9" text-anchor="middle" font-size="13" fill="#142431">01</text>
+<polygon points="310.1,139.6 344.9,139.6 344.9,194.8 310.1,194.8" fill="#E6D7BC"/><polygon points="318.5,152.8 336.5,152.8 336.5,188.8 318.5,188.8" fill="#8FC1C7"/>
+<rect class="cs c2" x="306.5" y="76.6" width="42" height="63"/>
+<path d="M306.5 76.6l21 21V118.6l-21 21M348.5 76.6l-21 21M348.5 139.6l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="327.5" y="246.7" text-anchor="middle" font-size="13" fill="#142431">02</text>
+<polygon points="374.5,133 409.3,133 409.3,188.2 374.5,188.2" fill="#E6D7BC"/><polygon points="382.9,146.2 400.9,146.2 400.9,182.2 382.9,182.2" fill="#8FC1C7"/>
+<rect class="cs c2" x="370.9" y="70" width="42" height="63"/>
+<path d="M370.9 70l21 21V112l-21 21M412.9 70l-21 21M412.9 133l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="391.9" y="241.7" text-anchor="middle" font-size="13" fill="#142431">03</text>
+<polygon points="441.4,133 476.2,133 476.2,188.2 441.4,188.2" fill="#E6D7BC"/><polygon points="449.8,146.2 467.8,146.2 467.8,182.2 449.8,182.2" fill="#8FC1C7"/>
+<rect class="cs c2" x="437.8" y="70" width="42" height="63"/>
+<path d="M437.8 70l21 21V112l-21 21M479.8 70l-21 21M479.8 133l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="458.8" y="236.5" text-anchor="middle" font-size="13" fill="#142431">04</text>
+<polygon points="511.8,133 546.6,133 546.6,188.2 511.8,188.2" fill="#E6D7BC"/><polygon points="520.2,146.2 538.2,146.2 538.2,182.2 520.2,182.2" fill="#8FC1C7"/>
+<rect class="cs c2" x="508.2" y="70" width="42" height="63"/>
+<path d="M508.2 70l21 21V112l-21 21M550.2 70l-21 21M550.2 133l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="529.2" y="231" text-anchor="middle" font-size="13" fill="#142431">05</text>
+<polygon points="586.1,133 620.9,133 620.9,188.2 586.1,188.2" fill="#E6D7BC"/><polygon points="594.5,146.2 612.5,146.2 612.5,182.2 594.5,182.2" fill="#8FC1C7"/>
+<rect class="cs c2" x="582.5" y="70" width="42" height="63"/>
+<path d="M582.5 70l21 21V112l-21 21M624.5 70l-21 21M624.5 133l-21 -21" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="603.5" y="225.3" text-anchor="middle" font-size="13" fill="#142431">06</text>
+<polygon points="661.9,139 702.7,139 702.7,194.2 661.9,194.2" fill="#E6D7BC"/><polygon points="673.3,152.2 691.3,152.2 691.3,188.2 673.3,188.2" fill="#8FC1C7"/>
+<rect class="cs c1" x="658.3" y="70" width="48" height="69"/>
+<path d="M658.3 70l24 24V115l-24 24M706.3 70l-24 24M706.3 139l-24 -24" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="682.3" y="217.8" text-anchor="middle" font-size="13" fill="#142431">07</text>
+<polygon points="746.7,139 787.5,139 787.5,194.2 746.7,194.2" fill="#E6D7BC"/><polygon points="758.1,152.2 776.1,152.2 776.1,188.2 758.1,188.2" fill="#8FC1C7"/>
+<rect class="cs c1" x="743.1" y="70" width="48" height="69"/>
+<path d="M743.1 70l24 24V115l-24 24M791.1 70l-24 24M791.1 139l-24 -24" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="767.1" y="207.7" text-anchor="middle" font-size="13" fill="#142431">08</text>
+<polygon points="839.4,139 880.2,139 880.2,194.2 839.4,194.2" fill="#E6D7BC"/><polygon points="850.8,152.2 868.8,152.2 868.8,188.2 850.8,188.2" fill="#8FC1C7"/>
+<rect class="cs c1" x="835.8" y="70" width="48" height="69"/>
+<path d="M835.8 70l24 24V115l-24 24M883.8 70l-24 24M883.8 139l-24 -24" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="859.8" y="196.6" text-anchor="middle" font-size="13" fill="#142431">09</text>
+<polygon points="941.7,139 982.5,139 982.5,182.1 941.7,182.1" fill="#E6D7BC"/><polygon points="953.1,152.2 971.1,152.2 971.1,176.1 953.1,176.1" fill="#8FC1C7"/>
+<rect class="cs c1" x="938.1" y="70" width="48" height="69"/>
+<path d="M938.1 70l24 24V115l-24 24M986.1 70l-24 24M986.1 139l-24 -24" fill="none" stroke="#142431" stroke-width=".6" opacity=".45"/>
+<text x="962.1" y="184.4" text-anchor="middle" font-size="13" fill="#142431">10</text>
+<g transform="translate(211.4 186.4)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(301.2 186.4)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(350.9 146.8)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(364.7 238.1)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(429.8 233.1)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(484.7 140.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(498.5 227.7)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(570.8 222.1)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(633.3 140.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(647.1 216.1)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(728.4 206.4)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(802.9 146.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(816.7 195.8)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(913.7 184.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(1007.6 146.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(1037 76)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(1055 97)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(1076 73.6)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(1085 184)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(266 283)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(242 274)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+<g transform="translate(293 287.2)"><circle r="7.5" fill="#7FA08E" opacity=".55"/><path d="M-7 0H7M0-7V7M-5-5L5 5M-5 5L5-5" stroke="#2C5C5A" stroke-width=".8"/></g>
+</g>
+<polygon points="70.6,204 77.3,263.8 221.6,253.4 227.5,300.7 650.3,267.8 1111.1,212.8 1096.1,58 320,58 206,89 214.5,193.9" fill="none" stroke="#142431" stroke-width="1.6" pointer-events="none"/>
+<g font-size="10.5" letter-spacing="2" fill="#5A5145" text-anchor="middle" pointer-events="none">
+<text transform="translate(488 267.3) rotate(-4.4)">RUA INTERNA · 6 m</text>
+<text transform="translate(44 178) rotate(-90)">RUA PÚBLICA</text>
+<text transform="translate(1154 178) rotate(-90)">PRAIA DE BITUPITÁ</text>
+<text transform="translate(1229 160) rotate(-90)">MAR</text>
+<text x="1055.6" y="137.2" font-size="9">VERDE COMUM</text>
+<text x="1055.6" y="150.4" font-size="9" letter-spacing=".5">acesso à praia</text>
+<text x="143" y="181.6" font-size="9">ENTRADA</text>
+</g>
+<g font-size="10" fill="#7A4F26" text-anchor="middle" pointer-events="none">
+<text transform="translate(1131.5 136) rotate(-90)">25,9 m de frente para o mar</text>
+<text x="704" y="48.4">129,4 m · divisa oeste, lado mais alto</text>
+<text transform="translate(57.4 234.4) rotate(-90)">10 m</text>
+</g>
+<g transform="translate(104 352) rotate(109.2)" pointer-events="none"><path d="M0 15V-15M-5-7L0-16 5-7" fill="none" stroke="#142431" stroke-width="1.3"/></g><text x="126" y="356" font-size="11" letter-spacing="1.5" fill="#142431">N</text>
+<g pointer-events="none" font-size="10" fill="#142431"><path d="M248 356h120M248 352v8M308 352v8M368 352v8" stroke="#142431" stroke-width="1.2" fill="none"/><text x="248" y="374" text-anchor="middle">0</text><text x="308" y="374" text-anchor="middle">10</text><text x="368" y="374" text-anchor="middle">20 m</text></g>
+<text x="704" y="362" font-size="10" letter-spacing="1" fill="#5A5145" pointer-events="none">Curvas de nível a cada 1 m, do levantamento planialtimétrico de 27/01/2026</text>
+</svg>
+      </div>
+      <div class="tela" id="vista-3d" role="tabpanel" aria-labelledby="aba-3d" tabindex="0" hidden>
+<svg class="p3d" viewBox="0 0 1135 456" role="group" aria-label="Vista 3D do estudo de implantação, com o relevo do levantamento: casas térreas na frente, casas de dois andares atrás, rua interna à direita e mar ao fundo.">
+<polygon points="909,67.4 1019.3,153.6 1111.9,132.2 1001.6,46" fill="#BFD8D2"/>
+<polygon points="823.8,77 832.5,82.7 841.3,87.7 850,94.4 858.8,99.5 867.5,104.7 876.3,111.4 885,117.6 893.8,122.3 902.5,128 911.3,134.3 920,139.6 928.7,146.2 937.5,152.9 946.2,159 956.7,158.2 967.1,157.4 977.6,156.6 988,155.9 998.4,155.1 1008.9,154.3 1019.3,153.6 1011.4,147.4 1003.6,141.2 995.7,135.1 987.8,128.9 979.9,122.8 972,116.6 964.2,110.5 956.3,104.3 948.4,98.2 940.5,92 932.6,85.8 924.8,79.7 916.9,73.5 909,67.4 898.3,68.6 887.7,69.8 877,71 866.4,72.2 855.7,73.4 845.1,74.6 834.4,75.8" fill="#EBDCC3"/>
+<polygon points="1111.9,132.2 1111.9,139.2 1019.3,160.6 1019.3,153.6" fill="#9DBDB6"/>
+<polygon points="1019.3,153.6 1019.3,160.6 946.2,177.4 946.2,159 956.7,158.2 967.1,157.4 977.6,156.6 988,155.9 998.4,155.1 1008.9,154.3 1019.3,153.6" fill="#D6C4A6"/>
+<polygon points="24,318.4 126.4,398.5 159.1,390.9 56.6,310.9" fill="#E0D2BA"/>
+<polygon points="126.4,398.5 159.1,390.9 159.1,419 126.4,426.5" fill="#C9B894"/>
+<polygon points="24,318.4 126.4,398.5 126.4,426.5 24,346.5" fill="#B9A882"/>
+<polygon points="90.9,337.4 99.9,342.4 108.8,347.9 117.7,353.9 126.7,359.2 135.6,365.3 135.6,393.7 126.7,387.8 117.7,381.9 108.8,376 99.9,370.1 90.9,364.3" fill="#B39E79"/>
+<polygon points="135.6,365.3 144.8,361.5 154,357.5 163.2,353.5 172.4,349.5 181.6,344.1 190.8,340.1 200,335.8 209.2,331.4 218.4,327.4 227.6,323.2 236.8,319.7 246,316.1 246,361.3 236.8,364 227.6,366.7 218.4,369.4 209.2,372.1 200,374.8 190.8,377.5 181.6,380.2 172.4,382.9 163.2,385.6 154,388.3 144.8,391 135.6,393.7" fill="#C7B28C"/>
+<polygon points="246,316.1 257.9,324.4 269.9,331.4 281.8,337.7 281.8,384.5 269.9,376.8 257.9,369 246,361.3" fill="#B39E79"/>
+<polygon points="281.8,337.7 291,336.6 300.2,335.3 309.4,332.7 318.6,334.5 327.8,336.5 337,334.6 346.2,335.2 355.4,333.5 364.5,331.5 373.7,329.9 382.9,327.6 392.1,323.6 401.3,319.4 410.5,314.9 419.7,310 428.9,304.7 438.1,300.4 447.3,295 456.4,291.2 465.6,287.2 474.8,283.3 484,280 493.2,278 502.4,276.7 511.6,275.7 520.8,274.9 530,271.6 539.2,268.1 548.3,263.1 557.5,258.7 566.7,254.3 575.9,250.7 585.1,247.1 594.3,241 603.5,237.6 603.5,288.4 594.3,291.1 585.1,293.9 575.9,296.6 566.7,299.3 557.5,302.1 548.3,304.8 539.2,307.6 530,310.3 520.8,313.1 511.6,315.8 502.4,318.6 493.2,321.3 484,324.1 474.8,326.8 465.6,329.6 456.4,332.3 447.3,335 438.1,337.8 428.9,340.5 419.7,343.3 410.5,346 401.3,348.8 392.1,351.5 382.9,354.3 373.7,357 364.5,359.8 355.4,362.5 346.2,365.3 337,368 327.8,370.7 318.6,373.5 309.4,376.2 300.2,379 291,381.7 281.8,384.5" fill="#C7B28C"/>
+<polygon points="603.5,237.6 612.4,235.6 621.3,234.1 630.2,238.2 639.1,236.8 648,237.5 656.9,237.2 665.8,236.2 674.6,235.6 683.5,233.1 692.4,231.8 701.3,229.4 710.2,227.1 719.1,224.9 728,223.7 736.9,220.5 745.8,216.9 754.7,213.2 763.6,208.5 772.5,205 781.4,201.8 790.3,199 799.2,196.6 808.1,194.2 817,192.3 825.9,189.9 834.8,189.1 843.6,185.7 852.5,182.4 861.4,179.8 870.3,177.1 879.2,173.5 888.1,170.3 897,167.2 905.9,164.1 914.8,161.2 923.7,158 932.6,156.8 941.5,155.4 941.5,173.7 932.6,176.7 923.7,179.8 914.8,182.8 905.9,185.8 897,188.8 888.1,191.8 879.2,194.8 870.3,197.9 861.4,200.9 852.5,203.9 843.6,206.9 834.8,209.9 825.9,212.9 817,216 808.1,219 799.2,222 790.3,225 781.4,228 772.5,231 763.6,234.1 754.7,237.1 745.8,240.1 736.9,243.1 728,246.1 719.1,249.1 710.2,252.2 701.3,255.2 692.4,258.2 683.5,261.2 674.6,264.2 665.8,267.2 656.9,270.3 648,273.3 639.1,276.3 630.2,279.3 621.3,282.3 612.4,285.3 603.5,288.4" fill="#C7B28C"/>
+<polygon points="941.5,155.4 932,148.6 922.5,141.3 913.1,135.3 903.6,128.9 894.1,122.6 884.6,117.5 875.1,110.7 865.7,103.9 856.2,98.4 846.7,92.2 837.2,85.8 827.7,80.5 827.7,97.1 837.2,103.5 846.7,109.9 856.2,116.3 865.7,122.7 875.1,129 884.6,135.4 894.1,141.8 903.6,148.2 913.1,154.6 922.5,161 932,167.3 941.5,173.7" fill="#B39E79"/>
+<polygon points="827.7,80.5 817.9,79.9 808,79.8 798.2,80.7 788.3,81 778.5,80.2 768.7,80.1 758.8,81.4 749,81.6 739.1,80.7 729.3,80.8 719.4,80.5 709.6,79.9 699.7,81.2 689.9,82.3 680,84 670.2,86.3 660.3,89.1 650.5,92.7 640.6,96.6 630.8,99.9 621,103 611.1,107 601.3,110.6 591.4,113.4 581.6,115.9 571.7,117.8 561.9,119.3 552,120.4 542.2,120.4 532.3,120.9 522.5,121 512.6,120.1 502.8,120 492.9,120 483.1,121.6 473.3,123.3 463.4,124.6 453.6,127.7 443.7,130.8 433.9,136.2 424,146.2 414.2,150.6 404.3,154.6 394.5,156.3 384.6,158.3 374.8,159.9 364.9,161.9 355.1,164.3 345.2,166.2 335.4,168.4 325.5,170.3 315.7,171.7 305.9,172.5 296,171.6 286.2,172.1 276.3,172.4 266.5,174.6 256.6,177.4 246.8,180.2 236.9,183 227.1,187.4 217.2,190.5 207.4,194.3 197.5,197.3 197.5,242.6 207.4,240.3 217.2,238.1 227.1,235.8 236.9,233.5 246.8,231.2 256.6,229 266.5,226.7 276.3,224.4 286.2,222.2 296,219.9 305.9,217.6 315.7,215.3 325.5,213.1 335.4,210.8 345.2,208.5 355.1,206.2 364.9,204 374.8,201.7 384.6,199.4 394.5,197.1 404.3,194.9 414.2,192.6 424,190.3 433.9,188.1 443.7,185.8 453.6,183.5 463.4,181.2 473.3,179 483.1,176.7 492.9,174.4 502.8,172.1 512.6,169.9 522.5,167.6 532.3,165.3 542.2,163 552,160.8 561.9,158.5 571.7,156.2 581.6,154 591.4,151.7 601.3,149.4 611.1,147.1 621,144.9 630.8,142.6 640.6,140.3 650.5,138 660.3,135.8 670.2,133.5 680,131.2 689.9,128.9 699.7,126.7 709.6,124.4 719.4,122.1 729.3,119.9 739.1,117.6 749,115.3 758.8,113 768.7,110.8 778.5,108.5 788.3,106.2 798.2,103.9 808,101.7 817.9,99.4 827.7,97.1" fill="#C7B28C"/>
+<polygon points="197.5,197.3 189.5,201.9 181.5,206.8 173.5,210.9 165.5,214.4 157.4,220.6 149.4,225.4 141.4,230 133.4,233.5 125.4,236.4 125.4,279.9 133.4,275.7 141.4,271.6 149.4,267.5 157.4,263.3 165.5,259.2 173.5,255 181.5,250.9 189.5,246.8 197.5,242.6" fill="#C7B28C"/>
+<polygon points="125.4,236.4 134.8,243.8 144.3,250.3 153.8,255.5 163.3,263.3 172.7,270.6 182.2,276.7 191.7,283.8 201.2,289.6 201.2,332.1 191.7,325.6 182.2,319.1 172.7,312.5 163.3,306 153.8,299.5 144.3,292.9 134.8,286.4 125.4,279.9" fill="#B39E79"/>
+<polygon points="201.2,289.6 192,293.1 182.8,296 173.6,302.1 164.4,306.4 155.2,310.1 146,313.2 136.9,317.2 127.7,321.7 118.5,326.7 109.3,329.5 100.1,333.6 90.9,337.4 90.9,364.3 100.1,361.6 109.3,358.9 118.5,356.2 127.7,353.5 136.9,350.9 146,348.2 155.2,345.5 164.4,342.8 173.6,340.1 182.8,337.5 192,334.8 201.2,332.1" fill="#C7B28C"/>
+<polygon points="90.9,337.4 99.9,342.4 108.8,347.9 117.7,353.9 126.7,359.2 135.6,365.3 144.8,361.5 154,357.5 163.2,353.5 172.4,349.5 181.6,344.1 190.8,340.1 200,335.8 209.2,331.4 218.4,327.4 227.6,323.2 236.8,319.7 246,316.1 259.3,317.6 272.6,319 285.8,320.3 299.1,324.6 312.4,328.1 325.7,329.7 338.9,331.8 352.2,334 361.5,332.2 370.8,330.5 380.1,328.5 389.4,325 398.7,320.4 408,316.6 417.4,311.1 426.7,306.3 436,301.3 445.3,296.2 454.6,292 463.9,287.9 473.2,284.1 482.5,280.4 491.8,278.3 501.1,277 510.4,275.7 519.7,275.1 529,272 538.3,268.4 547.6,263.6 557,258.9 566.3,254.5 575.6,250.8 584.9,247.2 594.2,241.1 603.5,237.6 612.4,235.5 621.4,234.1 630.3,238.2 639.3,236.8 648.2,237.5 657.1,237.2 666.1,236.3 675,235.5 684,233.1 692.9,231.7 701.9,229.3 710.8,226.9 719.7,224.8 728.7,223.6 737.6,220.2 746.6,216.6 755.5,212.8 764.5,208 773.4,204.7 782.3,201.5 791.3,198.7 800.2,196.3 809.2,193.9 818.1,192 827.1,189.6 836,188.8 844.9,185.1 853.9,182 862.8,179.4 871.8,176.5 863.9,170.2 856,164 848.1,158.5 839.2,160.7 830.2,162.9 821.3,164.3 812.4,164 803.4,167.4 794.5,170.1 785.5,172.4 776.6,175.1 767.6,177.6 758.7,180.1 749.8,182.9 740.8,186 731.9,190.2 722.9,194.4 714,198.2 705,201.5 696.1,204.2 687.2,206.4 678.2,208.3 669.3,211 660.3,212.8 651.4,215.5 642.4,217 633.5,216.6 624.6,216.3 615.6,217.7 606.7,218.1 597.7,218.9 588.8,218.5 579.8,219.7 570.5,223.2 561.2,228.7 551.9,233.2 542.6,237.2 533.3,241.9 524,246.7 514.7,251.8 505.4,255.8 496.1,258.2 486.8,259.7 477.5,260.2 468.2,261.7 458.9,264 449.6,267 440.2,270.2 430.9,272.5 421.6,275.1 412.3,278.9 403,283.5 393.7,287.8 384.4,294 375.1,299.3 365.8,304 356.5,308.2 347.2,311.7 337.9,314.4 328.6,316.4 315.8,314.2 303.1,312.2 290.3,309.3 277.6,306.4 264.9,303.6 252.1,298.5 239.4,295.3 226.6,293.4 213.9,291.3 201.2,289.6 192,293.1 182.8,296 173.6,302.1 164.4,306.4 155.2,310.1 146,313.2 136.9,317.2 127.7,321.7 118.5,326.7 109.3,329.5 100.1,333.6" fill="#DCC7A2"/>
+<polygon points="246,316.1 257.9,324.4 269.9,331.4 281.8,337.7 291.9,336.5 301.9,334.7 312,332.7 322,335.4 332.1,335.8 342.1,334.6 352.2,334 338.9,331.8 325.7,329.7 312.4,328.1 299.1,324.6 285.8,320.3 272.6,319 259.3,317.6" fill="#C4D3BB"/>
+<polygon points="762.7,81 771.2,88.1 779.8,95.3 788.3,103.5 796.9,112.3 805.4,119.5 813.9,128.1 822.5,136.7 831,143.5 839.6,151.1 848.1,158.5 856,164 863.9,170.2 871.8,176.5 881.7,172.5 891.7,169.1 901.6,165.6 911.6,162.3 921.6,158.7 931.5,156.8 941.5,155.4 932,148.6 922.5,141.3 913.1,135.3 903.6,128.9 894.1,122.6 884.6,117.5 875.1,110.7 865.7,103.9 856.2,98.4 846.7,92.2 837.2,85.8 827.7,80.5 816.9,79.7 806,80.2 795.2,81 784.4,80.4 773.5,79.8" fill="#C4D3BB"/>
+<polygon points="898.4,136.9 902.3,140.9 904.7,144.8 905.6,148.6 904.8,152 902.5,154.9 898.6,157.4 893.5,159.1 887.4,160.2 880.5,160.3 873.2,159.6 866,158.1 859.1,155.9 852.9,153.1 847.7,149.4 843.8,145.4 841.3,141.4 840.4,137.5 841.2,134.2 843.6,130.8 847.4,128.5 852.5,126.9 858.7,126.1 865.6,126.1 872.8,127.1 880.1,128.5 887,130.4 893.2,133" fill="#DCC7A2"/>
+<polygon points="769.1,177.2 777.9,174.8 786.7,172 795.5,169.8 804.2,167.1 813,163.8 821.8,164.4 830.6,162.8 839.3,160.7 848.1,158.5 839.6,151.1 831,143.5 822.5,136.7 813.9,128.1 805.4,119.5 796.9,112.3 788.3,103.5 779.8,95.3 771.2,88.1 762.7,81 751.7,81.6 740.8,80.8 729.9,80.7 718.9,80.4 708,80 697.1,81.1 686.1,83 675.2,85.1 683.7,91.7 692.3,100.1 700.8,107.2 709.4,116.2 717.9,124.8 726.4,133.9 735,141.5 743.5,150.3 752,159.7 760.6,168.8" class="lt" data-lot="10" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 10, 409 metros quadrados"/>
+<polygon points="698,203.6 706.8,200.9 715.7,197.4 724.6,193.7 733.5,189.2 742.4,185.4 751.3,182.4 760.2,179.6 769.1,177.2 760.6,168.8 752,159.7 743.5,150.3 735,141.5 726.4,133.9 717.9,124.8 709.4,116.2 700.8,107.2 692.3,100.1 683.7,91.7 675.2,85.1 665.4,87.7 655.5,90.7 645.7,94.9 635.8,97.8 626,101.6 616.1,104.7 606.3,108.9 596.4,112 604.9,118.7 613.4,126.7 621.8,133.8 630.3,141.8 638.7,149.9 647.2,157.8 655.7,166.6 664.1,173.6 672.6,181.4 681,189.7 689.5,196.7" class="lt" data-lot="9" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 9, 401 metros quadrados"/>
+<polygon points="633.2,216.7 642.5,217 651.7,215.5 661,212.6 670.2,210.7 679.5,208 688.7,206 698,203.6 689.5,196.7 681,189.7 672.6,181.4 664.1,173.6 655.7,166.6 647.2,157.8 638.7,149.9 630.3,141.8 621.8,133.8 613.4,126.7 604.9,118.7 596.4,112 586.2,114.8 576,117 565.7,118.8 555.5,119.8 545.2,120.7 535,121 524.8,120.8 533.1,127.4 541.4,135.7 549.8,142.2 558.1,149 566.5,156.6 574.8,164.6 583.2,171.4 591.5,178.8 599.8,185.5 608.2,192.8 616.5,200.9 624.9,208.1" class="lt" data-lot="8" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 8, 392 metros quadrados"/>
+<polygon points="573.3,221.8 579.8,219.7 588.7,218.5 597.6,218.9 606.5,218.1 615.4,217.7 624.3,216.4 633.2,216.7 624.9,208.1 616.5,200.9 608.2,192.8 599.8,185.5 591.5,178.8 583.2,171.4 574.8,164.6 566.5,156.6 558.1,149 549.8,142.2 541.4,135.7 533.1,127.4 524.8,120.8 513.8,120.3 502.7,120 491.7,120.3 480.7,122 469.7,123.7 458.7,126 466.9,132.7 475.1,140.1 483.3,147.9 491.5,155 499.6,162 507.8,169.6 516,177.1 524.2,183 532.4,189.8 540.6,196.8 548.8,204 556.9,210.8 565.1,216.6" class="lt" data-lot="7" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 7, 384 metros quadrados"/>
+<polygon points="515.3,251.6 525,246.3 534.6,241.4 544.3,236.2 554,232.4 563.6,227.6 573.3,221.8 565.1,216.6 556.9,210.8 548.8,204 540.6,196.8 532.4,189.8 524.2,183 516,177.1 507.8,169.6 499.6,162 491.5,155 483.3,147.9 475.1,140.1 466.9,132.7 458.7,126 448.4,129.3 438.1,133.5 427.8,143.1 417.4,149.6 407.1,153.6 396.8,156 404.7,161.9 412.6,168 420.5,174.4 428.4,181.7 436.3,188.2 444.2,195.4 452.1,202.1 460,209.3 467.9,216 475.8,222.4 483.7,228.5 491.6,234.8 499.5,239.9 507.4,245.4" class="lt" data-lot="6" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 6, 376 metros quadrados"/>
+<polygon points="460.3,263.6 469.4,261.6 478.6,260 487.8,259.5 496.9,258.2 506.1,255.6 515.3,251.6 507.4,245.4 499.5,239.9 491.6,234.8 483.7,228.5 475.8,222.4 467.9,216 460,209.3 452.1,202.1 444.2,195.4 436.3,188.2 428.4,181.7 420.5,174.4 412.6,168 404.7,161.9 396.8,156 387,157.8 377.2,159.5 367.4,161.3 357.7,163.8 347.9,165.7 338.1,167.8 346.2,175 354.4,181.9 362.5,188 370.7,193.5 378.8,199 387,203.6 395.1,209 403.3,215.1 411.4,220.4 419.5,226.9 427.7,235.1 435.8,243.2 444,251.2 452.1,257.7" class="lt" data-lot="5" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 5, 368 metros quadrados"/>
+<polygon points="408,281.6 418.5,276.1 428.9,273 439.4,270.5 449.8,266.9 460.3,263.6 452.1,257.7 444,251.2 435.8,243.2 427.7,235.1 419.5,226.9 411.4,220.4 403.3,215.1 395.1,209 387,203.6 378.8,199 370.7,193.5 362.5,188 354.4,181.9 346.2,175 338.1,167.8 326.9,170.1 315.8,171.7 304.6,172.5 293.5,171.6 282.3,172.5 290.7,179.1 299.1,186.8 307.5,194.1 315.9,200.7 324.2,207.9 332.6,212.3 341,215.1 349.4,220.8 357.7,227.8 366.1,237.2 374.5,246.8 382.9,254.6 391.3,263.9 399.6,273.2" class="lt" data-lot="4" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 4, 360 metros quadrados"/>
+<polygon points="358.4,307.5 368.4,302.8 378.3,297.5 388.2,291.7 398.1,285.7 408,281.6 399.6,273.2 391.3,263.9 382.9,254.6 374.5,246.8 366.1,237.2 357.7,227.8 349.4,220.8 341,215.1 332.6,212.3 324.2,207.9 315.9,200.7 307.5,194.1 299.1,186.8 290.7,179.1 282.3,172.5 271.8,173.3 261.2,176 250.6,179.2 240,182 229.4,186.4 237.5,193.8 245.6,201.2 253.6,208.9 261.7,215.9 269.7,222.8 277.8,229.4 285.9,236.3 293.9,244.8 302,251.7 310.1,258.9 318.1,267.6 326.2,275.2 334.3,283.4 342.3,290.9 350.4,300.3" class="lt" data-lot="3" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 3, 351 metros quadrados"/>
+<polygon points="197.5,197.3 189.9,201.7 182.2,206.4 190.6,213.3 198.9,220.9 207.3,229.1 215.7,236.6 224,245 232.4,252.8 240.8,260.1 249.1,268.3 257.5,275.9 265.9,282.6 274.2,290.3 282.6,297.5 291,305.3 299.3,311.2 313.9,313.8 328.6,316.4 338.5,314.2 348.5,311 358.4,307.5 350.4,300.3 342.3,290.9 334.3,283.4 326.2,275.2 318.1,267.6 310.1,258.9 302,251.7 293.9,244.8 285.9,236.3 277.8,229.4 269.7,222.8 261.7,215.9 253.6,208.9 245.6,201.2 237.5,193.8 229.4,186.4 218.8,190 208.2,194" class="lt" data-lot="2" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 2, 343 metros quadrados"/>
+<polygon points="182.2,206.4 174.1,210.6 166,214.2 157.9,220.3 149.7,225.2 141.6,229.9 133.5,233.5 125.4,236.4 134.8,243.8 144.3,250.3 153.8,255.5 163.3,263.3 172.7,270.6 182.2,276.7 191.7,283.8 201.2,289.6 215.2,291.7 229.2,293.7 243.2,295.9 257.3,300.6 271.3,305.4 285.3,307.7 299.3,311.2 291,305.3 282.6,297.5 274.2,290.3 265.9,282.6 257.5,275.9 249.1,268.3 240.8,260.1 232.4,252.8 224,245 215.7,236.6 207.3,229.1 198.9,220.9 190.6,213.3" class="lt" data-lot="1" data-status="disponivel" tabindex="0" role="button" aria-label="Lote 1, 335 metros quadrados"/>
+<polyline points="810.6,79.3 811.2,83.1 812.4,84.8 814,86.5 817.4,89.7 821.9,92.6 823.5,93.5 827.5,95.3 834.3,97 835.4,97.5 840.4,100.3 844.6,103.3 846.3,106.4 846.5,106.9 848.7,110.4 851.4,113.7 854.7,117 858,120.2 861.7,123.3 861.7,123.3 864,126.8 865.6,130.4 871.1,130.7 871.2,129.1 873.8,127.8 875.9,128 880.7,128.3 885.9,127.4 890.8,128.5 895.7,130.2 897.2,131.1 899.7,133.3 900.5,134.3 901.3,138.1 903,140.8 902.9,141.7 903,145.7 903,145.7 901.1,149.2 901.3,150.1 902.3,153.8 908.5,155 910.9,155.8 911,156.9 910.5,159.9 910.9,161.7" class="cn"/>
+<polyline points="899.8,162.4 897.8,158.9 893.4,158 890.6,156.5 889.4,154.8 888.9,152.9 887.8,149.2 884.4,146 878.5,143.3 872.1,141.3 870.4,141.2 864.7,140.5 859,139.9 857.2,139.5 849.7,138.6 848,138.4 843.6,138.8 840.2,140.2 839.7,140.6 834.9,141.8 836.8,145 836.2,147.8 836.1,149.2 834,151 833.9,153.7 834.6,156.4 834.9,157.4 836.9,160.9 839.5,164.3 840.2,165.7 841.3,167.9 845.3,171 847.4,174.5 847.9,176.7 848.7,178.2 850.5,181.7" class="cn"/>
+<polyline points="846.4,182.7 842.2,182.1 836,182.1 830.7,182.9 829,186.5" class="cn"/>
+<polyline points="784,80.4 788,83.5 790.8,86.8 794.5,89.9 798.5,93 799.5,94.4 801.1,96.4 802.7,100 802.5,101.7 802.2,104.1 803.5,107.4 803.5,107.8 801.2,110.5 796,111.4 792.9,110.3 788.8,110.7 788.5,111.3 792.4,114.4 795,115.5 798.7,116.9 802.3,120.1 803.8,122.4 804.4,123.6 803.7,127.2 803.8,127.7 804.5,131.5 804.8,133 804.5,135.5 803.4,136.9 801.3,140.2 801.3,140.2 803.5,143.7 807.3,146.8 810.2,150.1 810.1,152 809.2,154.4 809.4,156.3 809.8,158.2 811.5,161.8 815.3,164.9 816.9,167.2 812.9,168.9 804.6,167.4 804.5,167.4 799.6,168.4 799.3,168.6 796.7,171.1 792.8,173 791.1,174.5 790.1,175.8 785.5,177.2 785.3,179.8 784.7,181.4 784.1,184.1 784.7,186.4 784.4,188 783.8,190.6 782,192.5 781,193.4 777.3,195.4 774.6,198.2 774.5,198.3 771,200.4 766.8,202 762.5,201 758.6,200.5 753.3,199.2 749.8,198.5 743.8,197.4 741.5,197 733.7,195.7 733.5,195.7 727.7,196.1 720.7,195.5 717,195.6 713.6,194.9 707.4,195 702.3,195 700.4,194.5 695,192.7 691,192.1 683.7,191.3 683.7,191.3 683.7,191.3 686.9,194.6 689.7,197.9 690.3,201.4 690.5,201.7 692,205.4 692.5,208 692.9,209.1 692.5,212.9 692.4,213.2 692.8,217.1 692.5,217.9 690.3,221.1 689.9,221.8 689.2,225.2 688.3,226.1 687.2,228.5 687.9,230.2" class="cn" stroke-width="1.1"/>
+<polyline points="758.9,81.2 759.2,82.6 760.8,84.8 764.7,87.8 768.3,91 768.7,94.9 768.7,94.9 770.3,98.5 770,100.9 768.3,103 767.5,103.8 766.5,107.4 767,108.4 768.9,110.8 772.7,113.9 773.8,117.6 777.2,120.9 779.6,123.2 780.4,124.1 781.2,127.9 782.4,130.3 783.2,131.4 781.7,134.7 780.7,136 779.9,138.2 776.9,140.8 776.8,140.9 775.3,144.5 775.2,145.2 776.5,148.9 776.1,150 772.6,152.2 768.3,153.8 764.3,155.6 763.8,155.9 761.4,158.2 759.6,160.8 758.9,161.2 755.5,163.5 751.6,165.4 750.7,166.9 749.3,168.5 744.6,169.8 739.2,170.5 735.3,170.4 732.4,170.1 726,170 720.1,170.4 718.7,170.2 712,168.9 707.9,168.8 705.2,168.6 697.4,167.2 697,167.1 688.7,165.2 688,165 679.9,163.6 679.2,163.4 671.3,161.8 667.7,162.1 665.5,162.2 657.8,161.2 654.6,161.1 651.2,160.9 645.6,161.5 641.5,163.2 640.1,164.5 639.4,166.5 635.8,168.6 635.3,169.6 633.7,171.9 632.3,174.2 633.2,176.5 634.1,177.8 638.6,180.7 638.7,180.7 638.8,180.8 640.9,184.2 640.4,187 640.7,188.3 640.2,191.7 640.1,192.4 640.8,196.2 640.8,197.2 639.4,200.5 639.9,201.4 639.2,204.6 639,205.6 641.1,208.1 640.4,211.6 639.8,212.4 641.2,216.1 641.9,217.7 643.2,219.6 646.8,222.7 650.7,225.8 654.4,229 658.3,232.1 662.4,235.1" class="cn"/>
+<polyline points="157.9,351.6 155.1,348.2 155.1,345.3 154.7,344.3 151.5,341.1 146.3,338.4 146.1,338.3 144.7,337.2 142.3,335.2 138.7,332.1 134.8,329 131.6,325.7 127.9,322.6" class="cn"/>
+<polyline points="411.1,313.1 409.6,312.4 405.7,310.3 399.9,307.7 395.7,306.4 392.6,305.4 385.6,303 384.5,302.7 378.9,300.5 373,298.6 371,298.4 364.1,296.6 363,296.2 356.5,295.5 352.9,294.6 347.9,293.8 342.4,293 339.9,292.5 333.9,291 330.2,289.8 326.4,288.7 319.5,286.3 319.4,286.3 312.9,286.1 307.3,285.2 304.6,284.6 297.7,284.1 295.5,283.9 290.2,283.2 284.5,283.7 280.3,285.3 279.6,287.6 279.1,289.4 278.4,291.9 280,294.9 280.1,295.4 281.7,299.1 283.8,302.6 284.2,303.2 286.4,306 290.9,308.9 292.9,310 296.4,311.6 301,314.5 304.6,317.7 308.3,320.8 313.5,323.6 319.4,325.8 320.4,326 328.4,327.8 329.1,328 335.1,330.6 340.9,333.3" class="cn"/>
+<polyline points="739.9,80.6 743.8,83.7 747.7,86.8 749.8,89.9 749.8,90.3 749.9,94.2 750.4,95.4 750.9,98 752.6,101.6 752.6,102 752.8,105.5 754.5,108.4 754.8,109.1 754.8,113.1 755.1,113.8 754.7,117.1 754.4,118.2 753.5,121.3 753.3,122.2 752.7,125.5 753,126.9 752,129.7 751.9,131.1 749.3,133.9 749.2,134.3 748,137.9 747.5,138.7 746.6,141.7 745.3,143.1 743.7,144.4 739.1,145.7 733.4,146.2 731.4,146.4 727.6,146.6 721.8,146.9 716.1,147.4 710.8,148.2 707,148 703.7,147.6 697.1,146.3 695.2,145.9 687.9,144.5 686.5,144 679.8,142.3 677,141.5 672.5,140 665.8,137.7 665.5,137.7 658,136.5 655.7,135.9 648.1,133.7 648,133.7 640.9,131.4 637.8,130.7 631.7,130.8 628.3,133.1 622.6,131.6 616.8,129 616.7,129 610.5,129.1 604.8,129.5 599.5,130.3 594.5,131.3 589.8,131.2 588.1,131.3 586.2,132 584.4,133.3 585.6,136.2 589.8,139.2 590.2,142.7 590.4,143 593.5,146.3 594,150.2 594.6,151.1 596.3,153.6 598.4,157.1 598.3,158.9 598.4,161.1 600.7,164.6 600.7,165.7 599.9,168.7 599.9,170.1 601.2,172.4 603.2,176 604.5,178.6 605,179.5 607.6,182.9 607.9,186.1 608,186.8 608.8,190.6 612,193.9 616.2,196.9 617.9,198.9 618.9,200.3 621.1,203.7 624.5,206.9 627.3,210.3 627.7,211.5 627.9,214.1 628.5,217.1 628.6,218 629.2,221.8 630.2,223.3 630.9,225.4 634.4,228.6 638.2,231.7 642.1,234.8" class="cn"/>
+<polyline points="183.5,340.7 178.7,337.8 175.6,334.5 173.5,331 173.4,330 174.1,326.9 173.9,325.4 177.6,323.4 182.1,321.9 182.1,321 182.8,317.5 182.5,317 180.9,313.3 177,310.3 170.7,307.7 168.3,306.2" class="cn"/>
+<polyline points="428.9,300 424.3,299.2 421,297.8 414.8,296.6 411.6,296 405.2,294.1 404,293.7 395.9,291.7 395.6,291.7 389.6,289.1 383.3,286.9 382.7,286.7 374.5,284.9 373.7,284.8 365.5,282.7 365.3,282.6 359.7,280 353.4,278.3 351.9,277.9 344.4,275.6 343.3,275.3 335.4,273.7 334.5,273.4 329.2,271.1 322.4,268.7 322.2,268.7 314.8,267.8 311.1,267.3 305.9,265.8 303.1,265.2 297.6,262.5 292,259.8 291.8,259.7 283.9,257.7 282.8,257.6 274.7,255.8 273.9,255.6 269,256.7 263.5,257.4 256.6,256.9 253.6,256.7 249.1,255.9 243,256.1 239.9,255.8 235.6,255.2 229.7,254.2 227.7,254 221.7,254.3 218,256.3 217.7,257 216.3,259.9 216,261.4 218.3,264.8 219,266.9 219.6,268.5 222.8,271.8 224.2,275.4 225,276.6 227.2,278.7 229.3,282.2 232.3,285.5 234.9,288.9 240.9,291.5 247.2,294 247.5,294.1 253.5,296.6 257.3,299.7 261.7,302.7 266.6,305.5 271.8,308.3 272.4,308.6 277.6,311 282.5,313.8 287.7,316.6 291,318.2 293.3,319.3 298.7,322 303.6,324.9 308.6,327.1 309.4,327.5 315,330.2 319,333.3" class="cn"/>
+<polyline points="458.6,212.6 458.2,213.4 457.2,216.4 457.2,217.7 457.9,221.5 461.8,224.6 462.5,225.4 463,228.3 462.1,230 463.8,232.1 466.7,235.4 469.6,238.7 474.1,241.7 477.7,244.8 479,248.2 479.2,248.5 480.5,249.4 483.9,251.4 490.6,253.8 494.7,256.8 498.8,259.9 502.1,261.3 508.3,261.2 509.6,257.4 509.6,257.3 507.7,253.9 505.1,250.5 504.5,248.4 503.4,246.9 501.4,243.3 498.1,240.1 497.7,238.2 498.5,236 498.9,234.2 499.6,231.8 499.5,229.7 498.4,228.1 494.5,225 491.6,221.7 488.2,218.5 482.9,215.7 480.7,215 475.6,213.4 471,212.4 465.3,211.8 463.5,211.4 458.6,212.6" class="cn"/>
+<polyline points="376.5,159.5 380.8,162.5 383,163.2 387,165 391.4,168 394.7,171.2 394.6,172.3 390.5,174.1 384.3,174.1 383.2,173.9 376,172.6 373.3,172.2 366.4,169.8 366,169.7 358.8,169 354.5,170.6 349.7,171.8 345.6,173.5 345.4,174.6 345.2,178.1 345.2,178.7 346.7,182.3 350.6,185.4 357.3,187.8 357.8,188 365.5,189.9 367.8,190.8 372.7,192.3 378.1,194 379.6,194.7 385.3,197.3 390.6,198.8 393,199.6 399.6,202 403.5,203.9 405.1,204.7 410.6,207.5 417.1,209.9 417.9,210.3 422.8,212.6 427.7,215.5 432.4,218.4 437,221.3 440.4,224.5 441.9,228.2 442.2,229.3 443,231.9 445,235.4 446.3,237.3 447.1,238.9 447.8,242.7 447.9,243.6 445.5,246.6 445.2,247.3 445.9,251.1 447,252.7 448.5,254.5 451,257.9 452.6,261.6 457.9,261.2 463.1,260.4 467.7,262.1 473.2,263.3 476.6,264 483.4,266.4 483.5,266.4 491.1,268.6 494.6,270.2 496.9,271.3 502.2,274" class="cn"/>
+<polyline points="545.8,120.4 548.7,123.7 552.2,126.9 555.3,130.2 556.2,130.9 559.1,133.3 562,136.6 563.5,140.2 564.2,142.1 564.8,143.9 567.7,147.3 571,150.5 571.9,153.1 572,154.2 573.6,157.9 574.7,160.2 573.9,161.8 576,165.3 577.4,167.2 578.8,168.6 582.2,171.8 584.2,175.3 587.9,178.5 589.2,181.3 589.5,182.1 592.2,183.7 594.4,185 595.2,186.1 592.5,188.8 591,189.7 588.8,190.9 588.3,194.3 593.8,197.1 598.8,199.9 597.4,202.6 598.1,204 599,207.8 603.4,210.8 608.4,213.6 611.4,216.9 614.2,220.3 614.6,220.9 616.4,223.8 620,226.9 624,230 625.7,233.6 626.2,235 628.1,237" class="cn"/>
+<polyline points="719.4,80.3 719.6,81.1 720.7,84 722.9,87.5 724.5,89.8 724.9,91 724.1,94.4 724.1,95.2 725.5,98.9 725.5,100.5 725.9,102.8 728,106.3 729.4,108.5 729.7,109.8 729.5,113.4 728.8,114.1 727,116.4 722.9,118.1 718.3,119.5 713,120.3 707.2,120.7 702.5,120.1 700.3,120.2 692.1,118.8 691.7,118.6 684,116.4 682.1,115.8 675.9,114.3 672.8,113.6 667.1,112.3 664.4,111.9 658.3,112.1 654.7,111.2 649.6,110.2 644.8,109.5 641.6,108.9 634.9,108.6 633.2,108.2 625.4,106.1 625.2,106.1 619.3,103.4" class="cn"/>
+<polyline points="215.6,328.3 213.1,324.8 212.4,321 212.4,320.9 213.1,316.9 213,316.5 212.3,313.1 210.5,309.6 210.5,309.5 206.7,306.4 205.2,302.7 200.5,299.8 195.6,297 191.5,293.9" class="cn"/>
+<polyline points="458.1,288.2 454.1,285.1 451.1,281.9 451,280.5 450.4,278 447.4,274.7 444.9,271.3 444.4,270.4 443.2,267.7 440.2,267.1 433.4,266.7 431.9,270.3 431.9,270.5 433.3,274 431.9,275.4 427.8,277.2 422.5,278 417.9,277.5 413.8,276.1 411,275.2 404.9,274 402.2,273.2 395.9,272 392.5,271.5 388.7,271.2 382,271 379.7,270.4 373.3,269.1 371,268.4 364.5,265.9 362.5,265.6 356.2,263.9 352.9,263 347.8,261.8 343.8,260.8 339,259.9 333.4,257.7 332.5,257.4 324.9,255.1 323.5,254.9 316,253.9 315,253.5 309,250.8 304.2,248 299.9,245 296.3,243.5 293,242.6 287.4,241.4 284,240.7 277.1,238.3 276.9,238.2 268.6,236.6 267.7,236.5 262.4,233.7 258.9,230.5 253.5,229.7 248.6,230.9 243.6,231.8 237.8,231.4 236.5,231.2 228.2,229.6 228,229.6 219.4,227.8 219.1,227.7 211.3,225.6 210,225.4 203.8,225.5 198.1,225.9 192.2,226.3 189.1,226.7 186.9,227 181.6,227.8 175.5,228 169.8,228.4 164.8,229.5 159.9,230.6 154.9,230.6 152.8,230 147.4,228.3" class="cn"/>
+<polyline points="141.3,233.7 141.9,236.3 142.8,237.4 145.1,240.8 147.9,244.2 152.2,247.2 157.2,250 162.4,252.8 166.6,255.8 169.9,259 171.9,262.6 172.8,265.3 172.4,266.4 176,269.6 179,270.2 183,272 187.6,274.9 191.2,278 194.5,281.3 200.8,283.8 206,286.6 206.9,287 211.6,289.3 218.2,291.8 220.4,292.7 225.2,294.1 229.9,295.1 233.9,296.1 240.3,298.3 240.8,298.5 247.7,300.9 251.5,302.1 254.1,303.4 259.5,306.1 265.3,308.8 267.4,309.6 270.8,311.5 276.4,314.2 280.9,317.2 284.4,320.3 289.1,323.2 293.7,325.3 295.2,325.8 302.5,328.1 304.2,328.5 309.9,330.4" class="cn"/>
+<polyline points="544.7,260.2 542.4,258.2 541.3,257 539.5,253.5 535.4,250.4 532.5,247.1 532.1,245.2 532.5,243.1 531.9,240.1 531.7,239.3 529.3,235.9 526.8,232.5 523.8,229.2 523.4,228.6 521.4,225.7 519.5,222.2 519.1,220.3 518,218.5 515,215.3 510.8,212.2 505.5,209.7 505.2,209.5 505.1,209.4 502.8,206.1 499.6,202.8 495.3,199.9 491.1,196.9 486.6,193.9 482,191 480.7,190.3 476.1,188.3 469.9,185.8 465.8,183.6 464.8,183 459.8,180.1 454.3,177.4 448.9,174.7 445.2,172.4 444.1,171.8 439.7,168.8 433.2,166.3 429,163.3 428.1,159.5 428.2,159.1 425.7,156.1 420.9,153.2 420.2,152.9 412.4,151.7 411.6,151.4" class="cn"/>
+<polyline points="446.7,262.3 445.3,263.2 448.4,263.7 451.2,261.9 446.7,262.3" class="cn"/>
+<polyline points="301.3,171.8 304.2,175.2 309,178 312.9,181.2 314,183.2 314.8,184.7 317,188.2 319.4,191.6 321.8,194.3 322.4,194.9 323.6,198.6 324.6,201.4 325.2,202.2 327.2,205.8 330.9,208.9 335.4,209.8 340.3,208.8 345.1,207.6 351.4,207.5 355.4,205.7 359.5,204 364.8,203.2 369.9,202.2 375.9,202 377.1,202.2 385.1,204.3 385.4,204.5 389.8,207.3 394.8,210.1 400,212.9 404.4,215.9 408.3,218.9 412.7,220.9 414.3,221.5 418.4,224.6 421.4,227.7 421.5,227.9 421.4,231.9 421.8,232.9 422.6,235.6 422,238 418.7,240.4 418.6,240.5 415,242.5 412.2,245.2 411.6,246.1 410.2,248.5 408.6,250.8 408.2,251.9 404.7,254.1 399.2,254.8 392.7,254.6 389.7,255.1 387.6,255.5 380.9,255.2 376.2,254.3 371.4,252.7 367.9,252.2 364.4,252.2 357.2,251.6 355.3,251.1 348.4,248.7 345.5,247.3 342.6,246.1 335.8,243.7 333.9,243.2 327.3,241.6 324.4,240.7 320.2,239.3 313.3,236.9 313.2,236.9 307.9,234.1 303.7,231.1 301.2,227.7 296.4,224.8 293.3,221.6 289.2,218.5 282.6,216 278.8,212.9 274.3,210 270.2,208.2 268.4,207.4 262.1,204.8 258.5,204 254.8,202.5 249.4,201.8 242.7,201.5 238.9,202.2 237.5,202.4 230.5,201.8 227.3,200.9 221.7,198.2 216.7,195.4 214.6,194.3 211.4,192.6" class="cn"/>
+<polyline points="522.5,120.8 524.3,124.3 528.8,127.3 533,130.3 535.1,133.8 535.8,134.7 538.2,137.1 539.8,140.7 540.2,143 539.7,144.7 540.2,147.9 540.1,148.6 541.9,152.2 542.2,154.4 542.8,156 544.9,159.5 548.3,162.7 551.3,166 551.3,166.5 552.6,169.7 554.2,173.3 554.3,173.8 554.7,177.2 554.2,178.6 554.8,181.1 554.3,183.6 554.8,185.1 558.3,188.3 562.4,191.3 565.1,194.7 568.5,197.9 570.6,201.2 570.6,201.4 573.2,204.8 575.1,208.3 579.1,211.4 584.2,214.2 588.2,217.3 593.7,219.3 595.1,219.7 602.5,221.3 603.8,221.7 609.2,224.4 613.6,227.4 617.2,230.5 621.4,233.5" class="cn"/>
+<polyline points="689.8,82.2 694,85.2 694,85.7 696.4,88.6 696,92.1 695.6,92.8 692.9,94.7 687.9,95.7 684.6,95.3 678.1,93 677.8,92.9 671.1,90.5 668.1,90.1 660.9,89.3 659.9,89.1" class="cn"/>
+<polyline points="583.1,246.4 576.1,244 573.8,243.3 570.2,241.4 567,238.1 563.3,235 563.2,234.9 561.9,231.3 561.4,228.6 560.6,227.6 558.1,224.2 557.4,220.6 557.4,220.4 556.6,220 552.2,217.6 547,214.8 541.6,212.1 537.1,209.2 535.2,208.1 531.9,206.3 526.1,203.7 522.1,200.6 517.3,197.8 512.2,195 508.2,191.9 506.7,190.8 504.1,188.9 499.3,186 493.3,183.4 488,181.1 487.2,180.8 483,177.8 477.8,175 470.8,172.6 470.5,172.4 466.7,169.6 465.6,168.6 463.2,166.4 459.8,163.2 455.4,160.2 451.2,157.2 450.8,157 445.7,154.5 441.4,151.5 436.5,148.6 431.7,145.7 427.7,142.7" class="cn"/>
+<polyline points="277.7,172.3 282.9,175.1 284.3,178.8 284.2,179.6 280.3,181.5 275.9,183 270,183.3 268.1,182.5 262.8,179.7 257.3,177" class="cn" stroke-width="1.1"/>
+<polyline points="506,119.6 509.2,122.8 510,124.3 511.1,126.4 512.3,130.1 513.1,131.6 513.7,133.8 515.4,137.4 517.1,139.7 517.4,140.9 516.8,144.4 516.8,145 516.6,149 516.6,149.2 517.2,152.9 518.1,155.3 518.3,156.6 517.6,159.8 516,161.1 514.6,162.4 511.9,165.2 506.5,165.9 500,165.7 497.7,165.4 490.4,163.1 490,162.9 485.1,160.3 482.1,157 474,155.3 473,155.1 465.4,152.9 462.4,151.2 460.7,150 456.1,147.1 449.7,144.6 446,143.3 443.4,142 438.7,139.1 434.5,136.1" class="cn" stroke-width="1.1"/>
+<polyline points="326.5,212.7 327,212.8 333,212.9 340.1,213.4 341.1,213.5 347.1,214 352.2,213 358,212.6 363.4,212.3 364,212.4 370,212.1 375.1,211.2 381.1,210.9 384.6,211.4 388.6,214.5 393.8,217.3 396.4,220.7 395.9,222.5 394.7,225 394.8,226.6 394.7,229 393.3,230.3 389.8,232.5 385.5,234.1 380.3,235 374.6,235.5 368.9,235.9 365.1,235.9 362.3,235.7 354.8,234.8 353.4,234.6 346.3,233.1 344.3,232.7 337.2,230.4 334.6,227 330.6,223.9 327,220.7 323,217.7 323.6,215.3 326.3,212.9 326.5,212.7" class="cn" stroke-width="1.1"/>
+<polyline points="859.9,166.8" class="eixo"/>
+<g pointer-events="none">
+<text x="252.2" y="299.6" text-anchor="middle" font-size="12" fill="#142431">01</text>
+<text x="326.8" y="312.9" text-anchor="middle" font-size="12" fill="#142431">02</text>
+<text x="375.7" y="290" text-anchor="middle" font-size="12" fill="#142431">03</text>
+<text x="426.7" y="268.5" text-anchor="middle" font-size="12" fill="#142431">04</text>
+<text x="480.3" y="257.3" text-anchor="middle" font-size="12" fill="#142431">05</text>
+<text x="536.8" y="234.2" text-anchor="middle" font-size="12" fill="#142431">06</text>
+<text x="595.9" y="216.7" text-anchor="middle" font-size="12" fill="#142431">07</text>
+<text x="658.1" y="208.3" text-anchor="middle" font-size="12" fill="#142431">08</text>
+<text x="726" y="186.3" text-anchor="middle" font-size="12" fill="#142431">09</text>
+<text x="801.1" y="161.6" text-anchor="middle" font-size="12" fill="#142431">10</text>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M694.3 -346.2Q695.8 -361.7 694.3 -377.2" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M694.3 -377.2q-5 -6 -10 -2 M694.3 -377.2q-4 -2.5 -8 5 M694.3 -377.2q-1.8 -9 -3.5 -8 M694.3 -377.2q1.8 -9 3.5 -8 M694.3 -377.2q4 -2.5 8 5 M694.3 -377.2q5 -6 10 -2 M694.3 -377.2q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M664.2 -345Q665.7 -360.5 664.2 -376" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M664.2 -376q-5 -6 -10 -2 M664.2 -376q-4 -2.5 -8 5 M664.2 -376q-1.8 -9 -3.5 -8 M664.2 -376q1.8 -9 3.5 -8 M664.2 -376q4 -2.5 8 5 M664.2 -376q5 -6 10 -2 M664.2 -376q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M692.6 -332.8Q694.1 -348.3 692.6 -363.8" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M692.6 -363.8q-5 -6 -10 -2 M692.6 -363.8q-4 -2.5 -8 5 M692.6 -363.8q-1.8 -9 -3.5 -8 M692.6 -363.8q1.8 -9 3.5 -8 M692.6 -363.8q4 -2.5 8 5 M692.6 -363.8q5 -6 10 -2 M692.6 -363.8q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g class="cs3" data-lot="10">
+<polygon points="707.3,103.5 752.6,138.9 752.6,114.3 707.3,78.9" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="752.6,138.9 791.6,129.9 791.6,105.3 752.6,114.3" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="757.5,126.9 786.7,120.2 786.7,109.2 757.5,115.9" fill="#2C5C5A" opacity=".55"/>
+<polygon points="713.2,93.3 721.1,99.4 721.1,93.4 713.2,87.3" fill="#2C5C5A" opacity=".45"/>
+<polygon points="736.9,111.7 746.3,119.1 746.3,113.1 736.9,105.7" fill="#2C5C5A" opacity=".45"/>
+<polygon points="746.8,67.6 796.5,106.4 756.4,89 742.6,78.2" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="702.5,77.8 746.8,67.6 742.6,78.2" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="702.5,77.8 752.1,116.6 756.4,89 742.6,78.2" fill="#C39A5B" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="752.1,116.6 796.5,106.4 756.4,89" fill="#D4AE72" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M686.5 -299.8Q688 -315.3 686.5 -330.8" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M686.5 -330.8q-5 -6 -10 -2 M686.5 -330.8q-4 -2.5 -8 5 M686.5 -330.8q-1.8 -9 -3.5 -8 M686.5 -330.8q1.8 -9 3.5 -8 M686.5 -330.8q4 -2.5 8 5 M686.5 -330.8q5 -6 10 -2 M686.5 -330.8q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M774.1 -292.2Q775.6 -307.7 774.1 -323.2" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M774.1 -323.2q-5 -6 -10 -2 M774.1 -323.2q-4 -2.5 -8 5 M774.1 -323.2q-1.8 -9 -3.5 -8 M774.1 -323.2q1.8 -9 3.5 -8 M774.1 -323.2q4 -2.5 8 5 M774.1 -323.2q5 -6 10 -2 M774.1 -323.2q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g class="cs3" data-lot="9">
+<polygon points="624.2,120.2 669.5,155.6 669.5,132.5 624.2,97.1" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="669.5,155.6 708.5,146.6 708.5,123.5 669.5,132.5" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="674.4,145.1 703.6,138.4 703.6,127.4 674.4,134.1" fill="#2C5C5A" opacity=".55"/>
+<polygon points="630.1,111.4 638,117.6 638,111.6 630.1,105.4" fill="#2C5C5A" opacity=".45"/>
+<polygon points="653.8,129.9 663.2,137.3 663.2,131.3 653.8,123.9" fill="#2C5C5A" opacity=".45"/>
+<polygon points="663.7,85.8 713.3,124.6 673.3,107.2 659.5,96.4" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="619.4,96 663.7,85.8 659.5,96.4" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="619.4,96 669,134.8 673.3,107.2 659.5,96.4" fill="#C39A5B" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="669,134.8 713.3,124.6 673.3,107.2" fill="#D4AE72" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g class="cs3" data-lot="8">
+<polygon points="549,137.7 594.3,173.1 594.3,151.7 549,116.3" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="594.3,173.1 633.3,164.1 633.3,142.7 594.3,151.7" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="599.2,164.3 628.4,157.5 628.4,146.5 599.2,153.3" fill="#2C5C5A" opacity=".55"/>
+<polygon points="554.9,130.6 562.8,136.8 562.8,130.8 554.9,124.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="578.5,149.1 588,156.5 588,150.5 578.5,143.1" fill="#2C5C5A" opacity=".45"/>
+<polygon points="588.5,105 638.1,143.7 598,126.4 584.2,115.6" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="544.1,115.2 588.5,105 584.2,115.6" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="544.1,115.2 593.8,154 598,126.4 584.2,115.6" fill="#C39A5B" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="593.8,154 638.1,143.7 598,126.4" fill="#D4AE72" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<polygon points="755.6,129.6 788.7,121.9 817,144 783.9,151.7" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="773.5,134.1 788.1,130.7 803.8,143 789.2,146.4" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M635.2 -268.8Q636.7 -284.3 635.2 -299.8" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M635.2 -299.8q-5 -6 -10 -2 M635.2 -299.8q-4 -2.5 -8 5 M635.2 -299.8q-1.8 -9 -3.5 -8 M635.2 -299.8q1.8 -9 3.5 -8 M635.2 -299.8q4 -2.5 8 5 M635.2 -299.8q5 -6 10 -2 M635.2 -299.8q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M520.2 -267.4Q521.7 -282.9 520.2 -298.4" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M520.2 -298.4q-5 -6 -10 -2 M520.2 -298.4q-4 -2.5 -8 5 M520.2 -298.4q-1.8 -9 -3.5 -8 M520.2 -298.4q1.8 -9 3.5 -8 M520.2 -298.4q4 -2.5 8 5 M520.2 -298.4q5 -6 10 -2 M520.2 -298.4q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g class="cs3" data-lot="7">
+<polygon points="480.1,141.2 525.4,176.6 525.4,153.7 480.1,118.3" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="525.4,176.6 564.4,167.6 564.4,144.7 525.4,153.7" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="530.3,166.3 559.5,159.6 559.5,148.6 530.3,155.3" fill="#2C5C5A" opacity=".55"/>
+<polygon points="486,132.6 493.9,138.8 493.9,132.8 486,126.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="509.7,151.1 519.1,158.5 519.1,152.5 509.7,145.1" fill="#2C5C5A" opacity=".45"/>
+<polygon points="519.6,107 569.3,145.8 529.2,128.4 515.4,117.6" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="475.3,117.2 519.6,107 515.4,117.6" fill="#A98146" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="475.3,117.2 524.9,156 529.2,128.4 515.4,117.6" fill="#C39A5B" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="524.9,156 569.3,145.8 529.2,128.4" fill="#D4AE72" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<polygon points="672.5,147.8 705.6,140.1 741.8,168.4 708.7,176.1" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="690.4,152.3 705,148.9 728.6,167.4 714,170.8" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g class="cs3" data-lot="6">
+<polygon points="418.6,161.6 460,193.9 460,156.5 418.6,124.2" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="460,193.9 494.1,186.1 494.1,148.6 460,156.5" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="464.8,184.1 489.2,178.5 489.2,167.5 464.8,173.1" fill="#2C5C5A" opacity=".55"/>
+<polygon points="424.5,153.6 432.4,159.7 432.4,153.7 424.5,147.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="444.2,168.9 453.7,176.3 453.7,170.3 444.2,162.9" fill="#2C5C5A" opacity=".45"/>
+<polygon points="464.8,169.1 489.2,163.5 489.2,152.5 464.8,158.1" fill="#2C5C5A" opacity=".55"/>
+<polygon points="424.5,138.6 432.4,144.7 432.4,138.7 424.5,132.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="444.2,153.9 453.7,161.3 453.7,155.3 444.2,147.9" fill="#2C5C5A" opacity=".45"/>
+<polyline points="418.6,139.2 460,171.5 494.1,163.6" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="453.2,114 498.9,149.7 463.2,133.3 449.4,122.5" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="413.7,123.1 453.2,114 449.4,122.5" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="413.7,123.1 459.4,158.8 463.2,133.3 449.4,122.5" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="459.4,158.8 498.9,149.7 463.2,133.3" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M564 -240.6Q565.5 -256.1 564 -271.6" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M564 -271.6q-5 -6 -10 -2 M564 -271.6q-4 -2.5 -8 5 M564 -271.6q-1.8 -9 -3.5 -8 M564 -271.6q1.8 -9 3.5 -8 M564 -271.6q4 -2.5 8 5 M564 -271.6q5 -6 10 -2 M564 -271.6q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="597.2,166.9 630.4,159.3 666.6,187.6 633.5,195.3" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="615.1,171.5 629.8,168.1 653.4,186.6 638.8,189.9" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g class="cs3" data-lot="5">
+<polygon points="358.3,175.1 399.6,207.4 399.6,173.7 358.3,141.4" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="399.6,207.4 433.7,199.5 433.7,165.8 399.6,173.7" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="404.5,201.3 428.9,195.7 428.9,184.7 404.5,190.3" fill="#2C5C5A" opacity=".55"/>
+<polygon points="364.2,170.7 372.1,176.9 372.1,170.9 364.2,164.7" fill="#2C5C5A" opacity=".45"/>
+<polygon points="383.9,186.1 393.3,193.5 393.3,187.5 383.9,180.1" fill="#2C5C5A" opacity=".45"/>
+<polygon points="404.5,186.3 428.9,180.7 428.9,169.7 404.5,175.3" fill="#2C5C5A" opacity=".55"/>
+<polygon points="364.2,155.7 372.1,161.9 372.1,155.9 364.2,149.7" fill="#2C5C5A" opacity=".45"/>
+<polygon points="383.9,171.1 393.3,178.5 393.3,172.5 383.9,165.1" fill="#2C5C5A" opacity=".45"/>
+<polyline points="358.3,156.4 399.6,188.7 433.7,180.8" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="392.9,131.2 438.6,166.9 402.9,150.5 389.1,139.7" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="353.4,140.3 392.9,131.2 389.1,139.7" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="353.4,140.3 399.1,176 402.9,150.5 389.1,139.7" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="399.1,176 438.6,166.9 402.9,150.5" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M378.6 -258.7Q380.1 -274.2 378.6 -289.7" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M378.6 -289.7q-5 -6 -10 -2 M378.6 -289.7q-4 -2.5 -8 5 M378.6 -289.7q-1.8 -9 -3.5 -8 M378.6 -289.7q1.8 -9 3.5 -8 M378.6 -289.7q4 -2.5 8 5 M378.6 -289.7q5 -6 10 -2 M378.6 -289.7q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g class="cs3" data-lot="4">
+<polygon points="301,184.7 342.4,217.1 342.4,182.6 301,150.3" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="342.4,217.1 376.5,209.2 376.5,174.7 342.4,182.6" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="347.3,210.2 371.6,204.6 371.6,193.6 347.3,199.2" fill="#2C5C5A" opacity=".55"/>
+<polygon points="307,179.6 314.8,185.8 314.8,179.8 307,173.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="326.7,195 336.1,202.4 336.1,196.4 326.7,189" fill="#2C5C5A" opacity=".45"/>
+<polygon points="347.3,195.2 371.6,189.6 371.6,178.6 347.3,184.2" fill="#2C5C5A" opacity=".55"/>
+<polygon points="307,164.6 314.8,170.8 314.8,164.8 307,158.6" fill="#2C5C5A" opacity=".45"/>
+<polygon points="326.7,180 336.1,187.4 336.1,181.4 326.7,174" fill="#2C5C5A" opacity=".45"/>
+<polyline points="301,165.3 342.4,197.6 376.5,189.7" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="335.7,140.1 381.4,175.8 345.7,159.4 331.9,148.6" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="296.2,149.2 335.7,140.1 331.9,148.6" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="296.2,149.2 341.9,184.9 345.7,159.4 331.9,148.6" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="341.9,184.9 381.4,175.8 345.7,159.4" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<polygon points="528.4,169 561.5,161.3 597.7,189.6 564.6,197.3" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="546.3,173.5 560.9,170.1 584.5,188.6 569.9,192" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M499.3 -227.5Q500.8 -243 499.3 -258.5" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M499.3 -258.5q-5 -6 -10 -2 M499.3 -258.5q-4 -2.5 -8 5 M499.3 -258.5q-1.8 -9 -3.5 -8 M499.3 -258.5q1.8 -9 3.5 -8 M499.3 -258.5q4 -2.5 8 5 M499.3 -258.5q5 -6 10 -2 M499.3 -258.5q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="462.9,186.8 491.1,180.3 527.4,208.6 499.1,215.1" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="478.4,191.9 493,188.5 516.6,207 502,210.3" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g class="cs3" data-lot="3">
+<polygon points="246.7,194 288.1,226.3 288.1,190.4 246.7,158.1" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="288.1,226.3 322.2,218.4 322.2,182.5 288.1,190.4" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="293,218 317.3,212.4 317.3,201.4 293,207" fill="#2C5C5A" opacity=".55"/>
+<polygon points="252.6,187.4 260.5,193.6 260.5,187.6 252.6,181.4" fill="#2C5C5A" opacity=".45"/>
+<polygon points="272.3,202.8 281.8,210.2 281.8,204.2 272.3,196.8" fill="#2C5C5A" opacity=".45"/>
+<polygon points="293,203 317.3,197.4 317.3,186.4 293,192" fill="#2C5C5A" opacity=".55"/>
+<polygon points="252.6,172.4 260.5,178.6 260.5,172.6 252.6,166.4" fill="#2C5C5A" opacity=".45"/>
+<polygon points="272.3,187.8 281.8,195.2 281.8,189.2 272.3,181.8" fill="#2C5C5A" opacity=".45"/>
+<polyline points="246.7,173.1 288.1,205.4 322.2,197.5" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="281.3,147.9 327,183.6 291.3,167.2 277.6,156.4" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="241.9,157 281.3,147.9 277.6,156.4" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="241.9,157 287.6,192.7 291.3,167.2 277.6,156.4" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="287.6,192.7 327,183.6 291.3,167.2" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M257.9 -228.3Q259.4 -243.8 257.9 -259.3" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M257.9 -259.3q-5 -6 -10 -2 M257.9 -259.3q-4 -2.5 -8 5 M257.9 -259.3q-1.8 -9 -3.5 -8 M257.9 -259.3q1.8 -9 3.5 -8 M257.9 -259.3q4 -2.5 8 5 M257.9 -259.3q5 -6 10 -2 M257.9 -259.3q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M439.6 -220.5Q441.1 -236 439.6 -251.5" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M439.6 -251.5q-5 -6 -10 -2 M439.6 -251.5q-4 -2.5 -8 5 M439.6 -251.5q-1.8 -9 -3.5 -8 M439.6 -251.5q1.8 -9 3.5 -8 M439.6 -251.5q4 -2.5 8 5 M439.6 -251.5q5 -6 10 -2 M439.6 -251.5q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="402.6,204 430.8,197.4 467.1,225.8 438.8,232.3" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="418.1,209.1 432.7,205.7 456.3,224.2 441.7,227.5" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g class="cs3" data-lot="2">
+<polygon points="198.8,218.1 240.2,250.4 240.2,213.5 198.8,181.1" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="240.2,250.4 274.3,242.5 274.3,205.6 240.2,213.5" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="245.1,241.1 269.4,235.5 269.4,224.5 245.1,230.1" fill="#2C5C5A" opacity=".55"/>
+<polygon points="204.7,210.5 212.6,216.7 212.6,210.7 204.7,204.5" fill="#2C5C5A" opacity=".45"/>
+<polygon points="224.4,225.9 233.9,233.3 233.9,227.3 224.4,219.9" fill="#2C5C5A" opacity=".45"/>
+<polygon points="245.1,226.1 269.4,220.5 269.4,209.5 245.1,215.1" fill="#2C5C5A" opacity=".55"/>
+<polygon points="204.7,195.5 212.6,201.7 212.6,195.7 204.7,189.5" fill="#2C5C5A" opacity=".45"/>
+<polygon points="224.4,210.9 233.9,218.3 233.9,212.3 224.4,204.9" fill="#2C5C5A" opacity=".45"/>
+<polyline points="198.8,196.1 240.2,228.5 274.3,220.6" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="233.4,171 279.1,206.7 243.4,190.3 229.7,179.5" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="194,180.1 233.4,171 229.7,179.5" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="194,180.1 239.7,215.8 243.4,190.3 229.7,179.5" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="239.7,215.8 279.1,206.7 243.4,190.3" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<polygon points="345.3,212.9 373.6,206.3 409.8,234.7 381.6,241.2" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="360.8,218 375.4,214.6 399.1,233.1 384.5,236.4" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M381.6 -192.6Q383.1 -208.1 381.6 -223.6" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M381.6 -223.6q-5 -6 -10 -2 M381.6 -223.6q-4 -2.5 -8 5 M381.6 -223.6q-1.8 -9 -3.5 -8 M381.6 -223.6q1.8 -9 3.5 -8 M381.6 -223.6q4 -2.5 8 5 M381.6 -223.6q5 -6 10 -2 M381.6 -223.6q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M153.6 -193.1Q155.1 -208.6 153.6 -224.1" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M153.6 -224.1q-5 -6 -10 -2 M153.6 -224.1q-4 -2.5 -8 5 M153.6 -224.1q-1.8 -9 -3.5 -8 M153.6 -224.1q1.8 -9 3.5 -8 M153.6 -224.1q4 -2.5 8 5 M153.6 -224.1q5 -6 10 -2 M153.6 -224.1q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="291,220.7 319.3,214.1 355.5,242.5 327.3,249" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="306.5,225.8 321.1,222.4 344.7,240.8 330.1,244.2" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g class="cs3" data-lot="1">
+<polygon points="150.7,242.5 192.1,274.8 192.1,240.3 150.7,208" fill="#E8DDC9" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="192.1,274.8 226.2,267 226.2,232.5 192.1,240.3" fill="#FAF6EE" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="197,268 221.3,262.3 221.3,251.3 197,257" fill="#2C5C5A" opacity=".55"/>
+<polygon points="156.6,237.4 164.5,243.5 164.5,237.5 156.6,231.4" fill="#2C5C5A" opacity=".45"/>
+<polygon points="176.3,252.8 185.8,260.2 185.8,254.2 176.3,246.8" fill="#2C5C5A" opacity=".45"/>
+<polygon points="197,253 221.3,247.3 221.3,236.3 197,242" fill="#2C5C5A" opacity=".55"/>
+<polygon points="156.6,222.4 164.5,228.5 164.5,222.5 156.6,216.4" fill="#2C5C5A" opacity=".45"/>
+<polygon points="176.3,237.8 185.8,245.2 185.8,239.2 176.3,231.8" fill="#2C5C5A" opacity=".45"/>
+<polyline points="150.7,223 192.1,255.3 226.2,247.5" fill="none" stroke="#142431" stroke-width=".5" opacity=".6"/>
+<polygon points="185.3,197.8 231,233.5 195.4,217.1 181.6,206.3" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="145.9,206.9 185.3,197.8 181.6,206.3" fill="#955C3A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="145.9,206.9 191.6,242.6 195.4,217.1 181.6,206.3" fill="#B0714A" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+<polygon points="191.6,242.6 231,233.5 195.4,217.1" fill="#C28259" stroke="#142431" stroke-width=".5" stroke-linejoin="round"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M326.6 -179.6Q328.1 -195.1 326.6 -210.6" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M326.6 -210.6q-5 -6 -10 -2 M326.6 -210.6q-4 -2.5 -8 5 M326.6 -210.6q-1.8 -9 -3.5 -8 M326.6 -210.6q1.8 -9 3.5 -8 M326.6 -210.6q4 -2.5 8 5 M326.6 -210.6q5 -6 10 -2 M326.6 -210.6q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="243.1,243.7 271.4,237.2 307.6,265.5 279.4,272.1" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="258.6,248.8 273.2,245.5 296.8,263.9 282.2,267.3" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M274.4 -165.8Q275.9 -181.3 274.4 -196.8" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M274.4 -196.8q-5 -6 -10 -2 M274.4 -196.8q-4 -2.5 -8 5 M274.4 -196.8q-1.8 -9 -3.5 -8 M274.4 -196.8q1.8 -9 3.5 -8 M274.4 -196.8q4 -2.5 8 5 M274.4 -196.8q5 -6 10 -2 M274.4 -196.8q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M139.3 -155.4Q140.8 -170.9 139.3 -186.4" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M139.3 -186.4q-5 -6 -10 -2 M139.3 -186.4q-4 -2.5 -8 5 M139.3 -186.4q-1.8 -9 -3.5 -8 M139.3 -186.4q1.8 -9 3.5 -8 M139.3 -186.4q4 -2.5 8 5 M139.3 -186.4q5 -6 10 -2 M139.3 -186.4q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M224.8 -139.3Q226.3 -154.8 224.8 -170.3" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M224.8 -170.3q-5 -6 -10 -2 M224.8 -170.3q-4 -2.5 -8 5 M224.8 -170.3q-1.8 -9 -3.5 -8 M224.8 -170.3q1.8 -9 3.5 -8 M224.8 -170.3q4 -2.5 8 5 M224.8 -170.3q5 -6 10 -2 M224.8 -170.3q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<polygon points="195,270.6 223.3,264.1 248.5,283.8 220.2,290.3" fill="#E6D7BC" stroke="#142431" stroke-width=".3"/>
+<polygon points="210.5,275.7 225.1,272.3 237.7,282.2 223.1,285.6" fill="#8FC1C7" stroke="#142431" stroke-width=".3"/>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M66.4 -147.6Q67.9 -163.1 66.4 -178.6" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M66.4 -178.6q-5 -6 -10 -2 M66.4 -178.6q-4 -2.5 -8 5 M66.4 -178.6q-1.8 -9 -3.5 -8 M66.4 -178.6q1.8 -9 3.5 -8 M66.4 -178.6q4 -2.5 8 5 M66.4 -178.6q5 -6 10 -2 M66.4 -178.6q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M198.8 -102.6Q200.3 -118.1 198.8 -133.6" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M198.8 -133.6q-5 -6 -10 -2 M198.8 -133.6q-4 -2.5 -8 5 M198.8 -133.6q-1.8 -9 -3.5 -8 M198.8 -133.6q1.8 -9 3.5 -8 M198.8 -133.6q4 -2.5 8 5 M198.8 -133.6q5 -6 10 -2 M198.8 -133.6q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M148.7 -109.7Q150.2 -125.2 148.7 -140.7" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M148.7 -140.7q-5 -6 -10 -2 M148.7 -140.7q-4 -2.5 -8 5 M148.7 -140.7q-1.8 -9 -3.5 -8 M148.7 -140.7q1.8 -9 3.5 -8 M148.7 -140.7q4 -2.5 8 5 M148.7 -140.7q5 -6 10 -2 M148.7 -140.7q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g pointer-events="none">
+<g transform="translate(127.3 434.3)"><path d="M174.1 -106.9Q175.6 -122.4 174.1 -137.9" fill="none" stroke="#7A4F26" stroke-width="1.3"/><path d="M174.1 -137.9q-5 -6 -10 -2 M174.1 -137.9q-4 -2.5 -8 5 M174.1 -137.9q-1.8 -9 -3.5 -8 M174.1 -137.9q1.8 -9 3.5 -8 M174.1 -137.9q4 -2.5 8 5 M174.1 -137.9q5 -6 10 -2 M174.1 -137.9q0 -1.5 0 7" fill="none" stroke="#2C5C5A" stroke-width="1.2" stroke-linecap="round"/></g>
+</g>
+<g font-size="10.5" letter-spacing="2" fill="#5A5145" text-anchor="middle" pointer-events="none">
+<text x="1008" y="100.3" transform="rotate(-13 1008 100.3)" >MAR</text>
+<text x="934.9" y="113.1" transform="rotate(-13 934.9 113.1)" >PRAIA</text>
+<text x="548.2" y="285.2" transform="rotate(-14.5 548.2 285.2)" fill="#7A4F26">RUA INTERNA</text>
+<text x="95.7" y="357.2" transform="rotate(38 95.7 357.2)" >RUA PÚBLICA</text>
+</g></svg>
+      </div>
+      <div class="nota"><span>Estudo preliminar. Divisas, áreas e relevo vêm do levantamento; lotes, rua interna e casas são uma simulação e dependem de projeto e aprovação.</span><button type="button" id="abrir-planta">Ver topografia</button></div>
+    </div>
+    <div class="tabela-box rv">
+      <table class="tabela" id="tabela">
+        <caption>Tabela de preços</caption>
+        <thead><tr><th scope="col">Lote</th><th scope="col">Área</th><th scope="col">Frente para a rua interna</th><th scope="col">Casa simulada</th><th scope="col">Valor</th></tr></thead>
+        <tbody>
+              <tr data-lot="1" data-status="disponivel"><td>01<span class="selo"></span></td><td>335 m²</td><td>15,8 m</td><td>2 andares</td><td><small>R$</small>120.000</td></tr>
+              <tr data-lot="2" data-status="disponivel"><td>02<span class="selo"></span></td><td>343 m²</td><td>11,3 m</td><td>2 andares</td><td><small>R$</small>150.000</td></tr>
+              <tr data-lot="3" data-status="disponivel"><td>03<span class="selo"></span></td><td>351 m²</td><td>10,9 m</td><td>2 andares</td><td><small>R$</small>150.000</td></tr>
+              <tr data-lot="4" data-status="disponivel"><td>04<span class="selo"></span></td><td>360 m²</td><td>11,5 m</td><td>2 andares</td><td><small>R$</small>200.000</td></tr>
+              <tr data-lot="5" data-status="disponivel"><td>05<span class="selo"></span></td><td>368 m²</td><td>12,1 m</td><td>2 andares</td><td><small>R$</small>250.000</td></tr>
+              <tr data-lot="6" data-status="disponivel"><td>06<span class="selo"></span></td><td>376 m²</td><td>12,8 m</td><td>2 andares</td><td><small>R$</small>300.000</td></tr>
+              <tr data-lot="7" data-status="disponivel"><td>07<span class="selo"></span></td><td>384 m²</td><td>13,6 m</td><td>Térrea</td><td><small>R$</small>300.000</td></tr>
+              <tr data-lot="8" data-status="disponivel"><td>08<span class="selo"></span></td><td>392 m²</td><td>14,8 m</td><td>Térrea</td><td><small>R$</small>450.000</td></tr>
+              <tr data-lot="9" data-status="disponivel"><td>09<span class="selo"></span></td><td>401 m²</td><td>16,3 m</td><td>Térrea</td><td><small>R$</small>450.000</td></tr>
+              <tr data-lot="10" data-status="disponivel"><td>10<span class="selo"></span></td><td>409 m²</td><td>18,1 m</td><td>Térrea</td><td><small>R$</small>500.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="rodape">
+      <small>* Valores sujeitos a alteração sem aviso prévio. Áreas calculadas sobre o levantamento, sujeitas a ajuste no projeto.</small>
+      <a class="btn" href="https://wa.me/5585985572807?text=Ol%C3%A1!%20Vim%20pelo%20site%20bitupita.com%20e%20quero%20consultar%20a%20disponibilidade%20dos%20lotes."><svg aria-hidden="true"><use href="#i-zap"/></svg>Consultar disponibilidade</a>
+    </div>
+  </div>
+  <dialog class="luz" id="planta-original" aria-label="Levantamento planialtimétrico do terreno">
+    <img src="assets/topografia-bitupita.webp" alt="Levantamento planialtimétrico do terreno de Bitupitá sobre imagem aérea, com o limite e as curvas de nível" width="1660" height="1511" loading="lazy">
+    <form method="dialog"><span>Levantamento planialtimétrico · 27/01/2026 · Área 5.238,31 m² · Perímetro 406,63 m · SIRGAS 2000, fuso 24M</span><button>Fechar</button></form>
+  </dialog>
+</section>
+
+<div class="trancado" aria-hidden="true"></div>
+
+<!-- ================= VALORIZAÇÃO ================= -->
+<style>
+.valor{position:relative;background:var(--areia-2);padding:clamp(80px,11vw,160px) 0;overflow:hidden}
+.valor .grade{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:start}
+.valor h2{font-size:clamp(30px,4.4vw,62px);margin:12px 0 26px}
+.valor .txt{display:flex;flex-direction:column;gap:18px;max-width:52ch}
+.valor .txt p{color:#3F392F}
+.valor .estimativa{display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px 22px;margin-top:clamp(28px,4vw,48px);padding-top:26px;border-top:1px solid var(--noite)}
+.valor .estimativa b{font-family:var(--display);font-weight:400;font-size:clamp(64px,10vw,150px);line-height:.86;letter-spacing:.02em}
+.valor .estimativa b small{font-size:.42em}
+.valor .estimativa>span{flex:1 1 220px;max-width:32ch;font-size:15px;line-height:1.5;color:#3F392F;padding-bottom:6px}
+.valor .foto{aspect-ratio:4/5}
+.valor ul{list-style:none;margin:clamp(56px,7vw,96px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--linha)}
+.valor li{display:flex;gap:14px;align-items:flex-start;padding:22px 18px 22px 0;border-bottom:1px solid var(--linha);font-size:16px;line-height:1.4}
+.valor li svg{flex:none;width:34px;height:15px;margin-top:4px;color:var(--barro)}
+.valor .peixes{position:absolute;left:-30px;bottom:clamp(120px,22vw,340px);width:clamp(120px,15vw,220px);color:var(--barro);opacity:.3}
+@media (max-width:980px){.valor ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px){.valor .grade{grid-template-columns:1fr}.valor .foto{aspect-ratio:16/11}.valor .peixes{display:none}}
+@media (max-width:520px){.valor ul{grid-template-columns:1fr}}
+</style>
+<section class="valor" id="valorizacao" data-host>
+  <svg class="peixes ilus" data-speed="0.25" viewBox="0 0 120 50" aria-hidden="true"><use href="#i-peixe"/></svg>
+  <div class="wrap">
+    <div class="grade">
+      <div>
+        <span class="eyebrow rv">Valorização</span>
+        <h2 class="rv">A próxima fronteira de valorização</h2>
+        <div class="txt rv d1">
+          <p>Bitupitá não é apenas um destino paradisíaco intocado; é a próxima fronteira de valorização no litoral do Ceará, a 10 minutos de Curimãs.</p>
+          <p>Estamos oferecendo a chance de adquirir um terreno pé na areia em uma localização privilegiada, antes que os preços sigam a tendência de alta da região vizinha.</p>
+        </div>
+        <div class="estimativa rv">
+          <b><span data-count="20">20</span><small>%</small></b>
+          <span>ao ano. Estimativa conservadora da Terra Ventos, acompanhando o desenvolvimento turístico local impulsionado por esportes como o kitesurfe. Não é garantia de retorno.</span>
+        </div>
+      </div>
+      <figure class="quadro foto rv d1" data-host>
+        <img data-speed="-0.14" src="assets/praia-vila.webp" alt="Praia larga com kites na areia e a vila ao fundo" width="1600" height="900" loading="lazy">
+        <figcaption>Kites na areia, vila ao fundo</figcaption>
+      </figure>
+    </div>
+    <ul class="rv">
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Acesso direto à praia e entrada segura pela rua</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Documentação revisada</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>6 meses de vento constante para kitesurf e foil</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Compra direta com o proprietário</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Valor do m² abaixo do mercado</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Próximo a Curimãs</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Alta valorização da região</li>
+      <li><svg class="ilus" aria-hidden="true"><use href="#i-vento"/></svg>Apenas 10 lotes, projeto exclusivo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= VÍDEO ================= -->
+<style>
+.video{position:relative;height:clamp(420px,78vh,820px);overflow:hidden;background:var(--noite);color:var(--areia);display:grid;place-items:center;text-align:center}
+.video .midia{position:absolute;inset:-16% 0}
+.video .midia img,.video .midia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.video .midia video{opacity:0;transition:opacity 1.2s}
+.video .midia video.pronto{opacity:1}
+.video::after{content:"";position:absolute;inset:0;background:rgba(20,36,49,.42)}
+.video .centro{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:22px;padding:0 var(--gutter)}
+.video h2{font-size:clamp(28px,4.6vw,66px)}
+.video .script{font-size:clamp(34px,4.6vw,68px);color:var(--palha-clara);line-height:1}
+.video .play{display:grid;place-items:center;width:92px;height:92px;border:1px solid var(--areia);border-radius:50%;color:var(--areia);text-decoration:none;transition:background .3s,color .3s,transform .3s}
+.video .play:hover{background:var(--areia);color:var(--noite);transform:scale(1.06)}
+.video .play svg{width:26px;height:26px;margin-left:5px}
+.video small{font-weight:500;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+</style>
+<section class="video" id="video" data-host>
+  <div class="midia" data-speed="-0.24">
+    <img src="assets/kites.webp" alt="" width="1600" height="900" loading="lazy">
+    <!-- Para ativar o vídeo de fundo, coloque o arquivo em assets/video/bitupita.mp4 (mudo, 10 a 20 s, até ~8 MB). Sem o arquivo, a foto permanece. -->
+    <video id="filme" muted loop playsinline preload="none" data-src="assets/video/bitupita.mp4" aria-hidden="true"></video>
+  </div>
+  <div class="centro">
+    <span class="script rv">veja de perto</span>
+    <h2 class="rv">Imagens reais de Bitupitá</h2>
+    <a class="play rv d1" href="https://www.instagram.com/p/DRiZwaWCRz2/" aria-label="Assistir ao vídeo do local no Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3l15 9-15 9z"/></svg>
+    </a>
+    <small class="rv d2">Assista no Instagram</small>
+  </div>
+</section>
+
+<!-- ================= LOCALIZAÇÃO ================= -->
+<style>
+.local{padding:clamp(80px,11vw,160px) 0 clamp(64px,8vw,110px)}
+.local .cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end}
+.local h2{font-size:clamp(30px,4.6vw,66px);margin-top:12px}
+.local .cab p{color:var(--tinta-suave)}
+.local .coords{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:22px}
+.local .coords code{font-family:var(--texto);font-weight:400;font-size:17px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.local .mapa{margin-top:clamp(36px,5vw,64px);overflow-x:auto;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--espuma)}
+.local .mapa svg{display:block;width:100%;min-width:760px;height:auto}
+.local .mapa text{font-family:var(--texto)}
+.local .pulso{transform-origin:150px 132px;animation:pulso 2.8s ease-out infinite}
+@keyframes pulso{from{transform:scale(.5);opacity:.9}to{transform:scale(2.3);opacity:0}}
+@media (max-width:820px){.local .cab{grid-template-columns:1fr}}
+</style>
+<section class="local" id="localizacao">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <span class="eyebrow rv">Localização</span>
+        <h2 class="rv">No fim da rota<br>dos ventos</h2>
+      </div>
+      <div class="rv d1">
+        <p>Bitupitá fica em Barroquinha, no extremo oeste do litoral cearense, a 10 minutos de Curimãs. Acesse o mapa e descubra a localização privilegiada deste paraíso.</p>
+        <div class="coords">
+          <code>2°53'17.7"S · 41°16'05.0"W</code>
+          <a class="btn linha" href="https://www.google.com/maps/place/2%C2%B053'17.7%22S+41%C2%B016'05.0%22W/@-2.8882406,-41.2706379,17z">Ver no Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mapa rv" tabindex="0" role="img" aria-label="Esquema do litoral oeste do Ceará, de leste para oeste: Preá, Jericoacoara, Tatajuba, Camocim, Curimãs e Bitupitá">
+    <svg viewBox="0 0 1200 300">
+      <rect width="1200" height="300" fill="#DCE9E4"/>
+      <path d="M0 150c60-18 110-6 150-18s90 14 140 4 100-22 170-8 120-16 190-6 110-20 180-10 120-18 190-6 110 6 180-10v200H0z" fill="#EBDCC3"/>
+      <path class="ilus" style="color:#7A4F26" d="M0 150c60-18 110-6 150-18s90 14 140 4 100-22 170-8 120-16 190-6 110-20 180-10 120-18 190-6 110 6 180-10"/>
+      <g class="ilus" style="color:#2C5C5A" opacity=".55"><path d="M60 70c12-6 20 6 32 0s20 6 32 0M420 52c12-6 20 6 32 0s20 6 32 0M780 74c12-6 20 6 32 0s20 6 32 0M1040 48c12-6 20 6 32 0s20 6 32 0"/></g>
+      <g class="ilus" style="color:#142431" opacity=".8" transform="translate(238 46) scale(.34)"><use href="#i-canoa" width="240" height="200"/></g>
+      <g class="ilus" style="color:#142431" opacity=".7" transform="translate(600 40) scale(.3)"><use href="#i-kite" width="160" height="160"/></g>
+      <g class="ilus" style="color:#7A4F26" opacity=".75" transform="translate(900 168) scale(.3)"><use href="#i-carnauba" width="200" height="320"/></g>
+      <g class="ilus" style="color:#7A4F26" opacity=".75" transform="translate(40 176) scale(.26)"><use href="#i-carnauba" width="200" height="320"/></g>
+      <circle class="pulso" cx="150" cy="132" r="12" fill="none" stroke="#7A4F26" stroke-width="1.5"/>
+      <circle cx="150" cy="132" r="8" fill="#142431"/>
+      <text x="150" y="182" text-anchor="middle" font-size="19" letter-spacing="3" fill="#142431" font-family="Alta,'Julius Sans One',sans-serif">BITUPITÁ</text>
+      <text x="150" y="202" text-anchor="middle" font-size="12" letter-spacing="1.5" fill="#7A4F26">você está aqui</text>
+      <g fill="#142431" font-size="13" letter-spacing="1.5" text-anchor="middle">
+        <circle cx="290" cy="136" r="4"/><text x="290" y="170">Curimãs</text>
+        <circle cx="520" cy="124" r="4"/><text x="520" y="158">Camocim</text>
+        <circle cx="720" cy="116" r="4"/><text x="720" y="150">Tatajuba</text>
+        <circle cx="930" cy="112" r="4"/><text x="930" y="146">Jericoacoara</text>
+        <circle cx="1060" cy="110" r="4"/><text x="1060" y="144">Preá</text>
+      </g>
+      <path d="M150 122C190 96 250 96 290 126" fill="none" stroke="#142431" stroke-width="1" stroke-dasharray="3 4"/>
+      <text x="220" y="94" text-anchor="middle" font-size="12" letter-spacing="1.5" fill="#142431">10 min</text>
+      <text x="24" y="284" font-size="11" letter-spacing="2" fill="#5A5145">← PIAUÍ</text>
+      <text x="1176" y="284" text-anchor="end" font-size="11" letter-spacing="2" fill="#5A5145">FORTALEZA →</text>
+      <text x="600" y="284" text-anchor="middle" font-size="11" letter-spacing="2" fill="#5A5145">ESQUEMA SEM ESCALA</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ================= CHAMADA FINAL ================= -->
+<style>
+.final{position:relative;background:var(--noite);color:var(--areia);overflow:hidden;text-align:center}
+.final .fundo{position:absolute;inset:-16% 0;opacity:.3}
+.final .fundo img{width:100%;height:100%;object-fit:cover}
+.final .wrap{position:relative;padding-top:clamp(88px,12vw,170px);padding-bottom:clamp(72px,9vw,130px);display:flex;flex-direction:column;align-items:center}
+.final .script{font-size:clamp(40px,6vw,92px);line-height:1;color:var(--palha-clara)}
+.final h2{font-size:clamp(30px,5.4vw,80px);margin:10px 0 22px;max-width:14em}
+.final .lead{max-width:44ch;color:#DCD2C1}
+.final .acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.final .linhas{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;margin-top:26px;font-size:15px;color:#C9BFAE}
+.final .linhas a{text-underline-offset:4px}
+.pessoa{display:flex;align-items:center;gap:20px;margin-top:clamp(52px,7vw,90px);padding-top:32px;border-top:1px solid rgba(239,231,218,.25);text-align:left;max-width:620px}
+.pessoa img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+.pessoa b{display:block;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:18px}
+.pessoa span{display:block;font-size:15px;color:#C9BFAE;line-height:1.5}
+@media (max-width:520px){.pessoa{flex-direction:column;text-align:center}}
+</style>
+<section class="final" id="contato" data-host>
+  <div class="fundo" data-speed="-0.2"><img src="assets/enseada.webp" alt="" width="1600" height="900" loading="lazy"></div>
+  <div class="wrap">
+    <span class="script rv">seu paraíso espera por você</span>
+    <h2 class="rv">Garanta seu lugar ao sol (e ao vento)</h2>
+    <p class="lead rv d1">Não espere a valorização acontecer para decidir. Antecipe‑se.</p>
+    <div class="acoes rv d1">
+      <a class="btn clara" href="https://wa.me/5585985572807?text=Ol%C3%A1!%20Vim%20pelo%20site%20bitupita.com%20e%20quero%20saber%20mais%20sobre%20os%20lotes."><svg aria-hidden="true"><use href="#i-zap"/></svg>Falar no WhatsApp</a>
+    </div>
+    <div class="linhas rv d2">
+      <a href="tel:+5585985572807">+55 85 98557-2807</a>
+      <a href="mailto:info@terraventos.com">info@terraventos.com</a>
+      <span>We speak English · Hablamos Español</span>
+    </div>
+    <div class="pessoa rv">
+      <img src="assets/bernardo.webp" alt="Bernardo Carvalho Wertheim" width="600" height="600" loading="lazy">
+      <div>
+        <b>Bernardo Carvalho Wertheim</b>
+        <span>CEO, Terra Ventos. As melhores oportunidades de investimento em imóveis no litoral do Ceará, com assessoria especializada.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RODAPÉ ================= -->
+<style>
+.rodape-site{background:var(--noite-2);color:#C9BFAE;font-size:14px}
+.rodape-site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding-top:34px;padding-bottom:34px}
+.rodape-site img{width:150px;height:auto}
+.rodape-site nav{display:flex;flex-wrap:wrap;gap:6px 26px}
+.rodape-site a{color:var(--areia);text-underline-offset:4px;padding:8px 0}
+</style>
+<footer class="rodape-site">
+  <div class="wrap">
+    <img src="assets/logo-terra-ventos-branco.png" alt="Terra Ventos" width="647" height="219" loading="lazy">
+    <span>Oferecimento Terra Ventos. Invista com o vento a favor.</span>
+    <nav aria-label="Redes e contato">
+      <a href="https://www.instagram.com/terraventos/">Instagram</a>
+      <a href="https://wa.me/5585985572807">WhatsApp</a>
+      <a href="https://www.facebook.com/people/Terra-Ventos/61576076889577/">Facebook</a>
+      <a href="https://www.terraventos.com">terraventos.com</a>
+    </nav>
+    <span>© <span id="ano">2026</span> Terra Ventos. Todos os direitos reservados.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc=document.documentElement; doc.classList.add('js');
+  var calmo=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+  $('#ano').textContent=new Date().getFullYear();
+
+  /* Entradas suaves */
+  var rvs=$$('.rv');
+  if('IntersectionObserver' in window && !calmo){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rvs.forEach(function(el){io.observe(el)});
+  } else { rvs.forEach(function(el){el.classList.add('in')}) }
+
+  /* Contadores */
+  var fmt=function(n){return Math.round(n).toLocaleString('pt-BR')};
+  var conta=function(el){var alvo=+el.dataset.count,t0=null,d=1500;
+    (function passo(t){if(!t0)t0=t;var p=clamp((t-t0)/d,0,1);el.textContent=fmt(alvo*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(passo)})(performance.now())};
+  if('IntersectionObserver' in window && !calmo){
+    var ioc=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){conta(e.target);ioc.unobserve(e.target)}})},{threshold:.6});
+    $$('[data-count]').forEach(function(el){ioc.observe(el)});
+  }
+
+  /* Manifesto: as palavras acendem conforme o scroll */
+  var man=$('#manifesto'), palavras=[];
+  if(man && !calmo){
+    (function fatiar(no){Array.prototype.slice.call(no.childNodes).forEach(function(n){
+      if(n.nodeType===3){var frag=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){frag.appendChild(document.createTextNode(' '))}else{var s=document.createElement('span');s.textContent=w;frag.appendChild(s);palavras.push(s)}});no.replaceChild(frag,n)}
+      else if(n.nodeType===1){fatiar(n)}})})(man);
+  }
+
+  /* Galeria horizontal presa ao scroll (telas largas) */
+  var pano=$('#galeria'), trilho=$('#trilho'), barra=$('#progresso'), curso=0, fixa=false;
+  function medir(){
+    var pode=!calmo && window.innerWidth>=960 && window.innerHeight>=560;
+    if(pode){doc.classList.add('fixa');fixa=true;trilho.scrollLeft=0;curso=Math.max(0,trilho.scrollWidth-window.innerWidth);pano.style.height=(window.innerHeight+curso)+'px'}
+    else{doc.classList.remove('fixa');fixa=false;pano.style.height='';trilho.style.transform=''}
+  }
+
+  /* Parallax: cada camada se desloca conforme a distância do seu centro ao centro da tela */
+  var nav=$('#nav'), hero=$('#topo'), pedido=false;
+  var camadas=calmo?[]:$$('[data-speed]').map(function(el){return {el:el,v:parseFloat(el.dataset.speed),topo:!!el.closest('.hero'),y:0,h:0}});
+  function basear(){var sy=window.scrollY;camadas.forEach(function(c){c.el.style.transform='';var r=c.el.getBoundingClientRect();c.y=r.top+sy+r.height/2;c.h=r.height})}
+  function quadro(){
+    pedido=false; var vh=window.innerHeight, sy=window.scrollY, leve=window.innerWidth<760?.55:1;
+    nav.classList.toggle('solida',sy>hero.offsetHeight-110);
+    camadas.forEach(function(c){var d=c.topo?-sy:(c.y-sy-vh/2); if(Math.abs(d)>vh*1.6+c.h/2)return;
+      c.el.style.transform='translate3d(0,'+(d*c.v*leve).toFixed(1)+'px,0)'});
+    if(palavras.length){var m=man.getBoundingClientRect(), p=clamp((vh*.86-m.top)/(m.height+vh*.42),0,1), n=palavras.length;
+      palavras.forEach(function(s,i){s.style.opacity=clamp((p*n-i)/3+.16,.16,1)})}
+    if(fixa){var pr=pano.getBoundingClientRect(), q=curso?clamp(-pr.top/curso,0,1):0;
+      trilho.style.transform='translate3d('+(-q*curso).toFixed(1)+'px,0,0)'; if(barra)barra.style.transform='scaleX('+q.toFixed(4)+')'}
+  }
+  function pedir(){if(!pedido){pedido=true;requestAnimationFrame(quadro)}}
+  window.addEventListener('scroll',pedir,{passive:true});
+  window.addEventListener('resize',function(){medir();basear();pedir()});
+  window.addEventListener('load',function(){medir();basear();pedir()});
+  medir(); basear(); quadro();
+
+  /* Planta (2D e 3D) e tabela conversam */
+  var marcas=$$('.planta [data-lot]'), linhas=$$('#tabela tbody tr');
+  var rotulos={reservado:'Reservado',vendido:'Vendido'};
+  linhas.forEach(function(tr){var st=tr.dataset.status, selo=$('.selo',tr); if(rotulos[st])selo.textContent=rotulos[st];
+    $$('.planta .lt[data-lot="'+tr.dataset.lot+'"]').forEach(function(g){g.dataset.status=st})});
+  function ativar(n){marcas.forEach(function(g){g.classList.toggle('ativo',g.dataset.lot===n)});linhas.forEach(function(tr){tr.classList.toggle('ativo',tr.dataset.lot===n)})}
+  marcas.concat(linhas).forEach(function(el){
+    el.addEventListener('mouseenter',function(){ativar(el.dataset.lot)});
+    el.addEventListener('focus',function(){ativar(el.dataset.lot)});
+    el.addEventListener('click',function(){ativar(el.dataset.lot)});
+  });
+  $$('.planta .tela').forEach(function(t){t.addEventListener('mouseleave',function(){ativar('')})});
+  var abas=$$('.planta .abas button');
+  abas.forEach(function(bt){bt.addEventListener('click',function(){
+    abas.forEach(function(o){var on=o===bt;o.setAttribute('aria-selected',on?'true':'false');$('#'+o.getAttribute('aria-controls')).hidden=!on});
+    basear();pedir()})});
+
+  /* Planta original */
+  var dlg=$('#planta-original'), abrir=$('#abrir-planta');
+  if(dlg&&abrir){abrir.addEventListener('click',function(){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')});
+    dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()})}
+
+  /* Vídeo de fundo opcional: só aparece se o arquivo existir */
+  var filme=$('#filme');
+  if(filme && !calmo && 'IntersectionObserver' in window){
+    var iov=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;iov.disconnect();
+      filme.addEventListener('canplay',function(){filme.classList.add('pronto');var p=filme.play();if(p&&p.catch)p.catch(function(){})},{once:true});
+      filme.addEventListener('error',function(){filme.remove()},{once:true});
+      filme.src=filme.dataset.src})},{rootMargin:'300px'});
+    iov.observe(filme);
+  }
+})();
+</script>
+</body>
+</html>
