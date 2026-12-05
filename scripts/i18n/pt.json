@@ -213,6 +213,50 @@
 },
 {
 "k": "texto",
+"t": "Bitupitá"
+},
+{
+"k": "texto",
+"t": "O canal e os bancos de areia na maré baixa"
+},
+{
+"k": "texto",
+"t": "Cajueiro da Praia"
+},
+{
+"k": "texto",
+"t": "Sombra à beira-mar, no lado piauiense"
+},
+{
+"k": "texto",
+"t": "Barra Grande"
+},
+{
+"k": "texto",
+"t": "Curral de pesca na água calma"
+},
+{
+"k": "texto",
+"t": "Chaval"
+},
+{
+"k": "texto",
+"t": "Canoas no rio, junto ao mangue"
+},
+{
+"k": "texto",
+"t": "Delta do Parnaíba"
+},
+{
+"k": "texto",
+"t": "De barco entre os manguezais"
+},
+{
+"k": "texto",
+"t": "Fotos: Bitupitá, acervo Terra Ventos. Cajueiro da Praia, Barra Grande e Chaval, de Otávio Nogueira (<1>CC BY 2.0</1>). Delta do Parnaíba, de Chico Rasta/MTur. Imagens do Wikimedia Commons, recortadas."
+},
+{
+"k": "texto",
 "t": "currais de pesca"
 },
 {
@@ -258,10 +302,6 @@
 {
 "k": "texto",
 "t": "Curimãs · 10 min →"
-},
-{
-"k": "texto",
-"t": "Cajueiro da Praia"
 },
 {
 "k": "texto",
@@ -474,10 +514,6 @@
 {
 "k": "texto",
 "t": "Litoral do Piauí"
-},
-{
-"k": "texto",
-"t": "Barra Grande"
 },
 {
 "k": "texto",
@@ -1241,7 +1277,11 @@
 },
 {
 "k": "texto",
-"t": "← PARNAÍBA · 1h45"
+"t": "Parnaíba"
+},
+{
+"k": "texto",
+"t": "← PIAUÍ"
 },
 {
 "k": "texto",
@@ -1378,6 +1418,66 @@
 {
 "k": "atributo",
 "t": "Estrada asfaltada cruzando dunas e mangue em direção à vila"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Bitupitá na maré baixa"
+},
+{
+"k": "atributo",
+"t": "Bitupitá na maré baixa: o canal, os bancos de areia e o mar ao fundo"
+},
+{
+"k": "atributo",
+"t": "Canal de maré e bancos de areia em Bitupitá, vistos do alto"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Cajueiro da Praia"
+},
+{
+"k": "atributo",
+"t": "Cajueiro da Praia, no Piauí, do outro lado da baía · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Árvores de troncos retorcidos fazendo sombra sobre a areia, em Cajueiro da Praia"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Barra Grande"
+},
+{
+"k": "atributo",
+"t": "Curral de pesca em Barra Grande, no Piauí · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Curral de pesca de varas fincadas na água calma, em Barra Grande"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Chaval"
+},
+{
+"k": "atributo",
+"t": "Canoas no rio, junto ao mangue, em Chaval, no Ceará · foto: Otávio Nogueira, CC BY 2.0"
+},
+{
+"k": "atributo",
+"t": "Canoas coloridas ancoradas no rio, com o mangue ao fundo, em Chaval"
+},
+{
+"k": "atributo",
+"t": "Ampliar: Delta do Parnaíba"
+},
+{
+"k": "atributo",
+"t": "Barco entre os manguezais do Delta do Parnaíba, no Piauí · foto: Chico Rasta/MTur"
+},
+{
+"k": "atributo",
+"t": "Barco navegando um braço de rio entre manguezais no Delta do Parnaíba"
 },
 {
 "k": "atributo",
@@ -1589,7 +1689,7 @@
 },
 {
 "k": "atributo",
-"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e Parnaíba a 1h45"
+"t": "Esquema do litoral, de leste para oeste: aeroporto de Jericoacoara a 2h30, Preá, Jericoacoara, Tatajuba, Camocim, Curimãs a 10 minutos, Bitupitá, e o aeroporto de Parnaíba a 1h45"
 },
 {
 "k": "atributo",
