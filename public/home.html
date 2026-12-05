@@ -383,6 +383,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .regiao .atr small{font-weight:500;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--barro)}
 .regiao .atr b{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:19px;line-height:1.2}
 .regiao .atr p{font-size:15.5px;line-height:1.5;color:#3F392F;margin:0}
+.regiao .pontal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(22px,4vw,64px);align-items:start;margin-top:clamp(40px,6vw,84px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--noite)}
+.regiao .pontal .fotos{display:grid;gap:10px;margin:0}
+.regiao .pontal figure{margin:0}
+.regiao .pontal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.regiao .pontal figcaption{font-size:13px;color:var(--tinta-suave);padding-top:6px}
+.regiao .pontal h3{font-size:clamp(26px,3.6vw,48px);margin:10px 0 0;letter-spacing:.08em}
+.regiao .pontal .lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;margin:16px 0 0;max-width:48ch}
+.regiao .pontal dl{margin:clamp(20px,3vw,34px) 0 0;display:grid;gap:0}
+.regiao .pontal dl>div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:6px 20px;padding:16px 0;border-top:1px solid var(--linha)}
+.regiao .pontal dt{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:15px;color:var(--barro)}
+.regiao .pontal dd{margin:0;font-size:15.5px;line-height:1.55;color:#3F392F}
+@media (max-width:820px){.regiao .pontal{grid-template-columns:1fr}.regiao .pontal .fotos{order:2}.regiao .pontal dl>div{grid-template-columns:1fr}}
 @media (max-width:1000px){.regiao .atr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:820px){.regiao .cab{grid-template-columns:1fr}}
 @media (max-width:520px){.regiao .atr{grid-template-columns:1fr}}
@@ -456,14 +468,31 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       </svg>
     </div>
     <p class="nota rv"><i>← Deslize o mapa. </i>Mapa esquemático, sem escala. Bitupitá integra a APA Delta do Parnaíba (ICMBio).</p>
+    <div class="pontal rv" id="pontal-das-almas">
+      <div class="fotos">
+        <figure><img src="assets/estrada.webp" alt="Estrada asfaltada cruzando dunas e mangue em direção à vila" width="1600" height="900" loading="lazy"><figcaption>Dunas, apicuns e mangue na chegada a Bitupitá.</figcaption></figure>
+        <figure><img src="assets/enseada.webp" alt="Enseada de Bitupitá vista do alto, com dunas e coqueiros" width="1600" height="900" loading="lazy"><figcaption>A enseada e o campo de dunas, vistos do alto.</figcaption></figure>
+      </div>
+      <div>
+        <span class="eyebrow">No fim da praia</span>
+        <h3>Pontal das Almas</h3>
+        <p class="lead">A última praia do Ceará antes do Piauí. Uma ponta de duna deserta que avança sobre a baía onde o Timonha e outros quatro rios chegam ao mar, a mais de 400 km de Fortaleza.</p>
+        <dl>
+          <div><dt>Encontro das águas</dt><dd>Rio e mar se misturam entre dunas, coqueiros e manguezal. Do outro lado da baía se vê Cajueiro da Praia, já no Piauí.</dd></div>
+          <div><dt>Sossego</dt><dd>Praia desabitada, dentro da área de proteção do Delta do Parnaíba. Passeio fora do óbvio: o caminho muda com a maré e com os canais, então se vai com quem é da vila.</dd></div>
+          <div><dt>Santa Adelaide</dt><dd>Bitupitá já se chamou Almas. No Pontal fica o túmulo de Adelaide Tahim, nascida em Belém, na Palestina, lembrada pela caridade e venerada pelos moradores como santa desde 1929. Em agosto a vila faz os seus festejos.</dd></div>
+        </dl>
+      </div>
+    </div>
     <ul class="atr rv">
-      <li><small>No fim da praia</small><b>Pontal das Almas</b><p>A última praia do Ceará. Cinco rios chegam juntos ao mar (Timonha, Ubatuba, Chapada, Carapinas e Camelo) e, do outro lado da barra, já se vê o Piauí.</p></li>
+      
       <li><small>De barco</small><b>Estuário do Timonha e Ubatuba</b><p>Mangue e bancos de areia bem conservados, berçário do peixe-boi-marinho. Pescadores da região levam para ver, com sorte, peixe-boi, cavalo-marinho, tartarugas e aves.</p></li>
       <li><small>Na frente da vila</small><b>Currais de pesca</b><p>Cercos de mourões que avançam mais de cinco milhas mar adentro. É deles que as canoas voltam com o peixe do dia.</p></li>
       <li><small>Atrás da vila</small><b>Lago Verde e rio da Chapada</b><p>O Lago Verde do Venâncio e o rio da Chapada: lagoa, mangue e dunas para explorar sem pressa.</p></li>
       <li><small>A 10 minutos</small><b>Curimãs</b><p>A praia vizinha e parada de quem faz downwind de kite. Vila de pescadores, praia larga e quase nenhum turismo.</p></li>
       <li><small>Do outro lado do rio</small><b>Cajueiro da Praia</b><p>No Piauí: o Cajueiro Rei, com cerca de 8.800 m² de copa, um dos maiores cajueiros do mundo, e a base do ICMBio que cuida do peixe-boi-marinho.</p></li>
       <li><small>Litoral do Piauí</small><b>Barra Grande</b><p>Vila de kitesurf conhecida no mundo todo, com pousadas, restaurantes e o passeio do cavalo-marinho pelo mangue.</p></li>
+      <li><small>No caminho de Jeri</small><b>Camocim</b><p>A Ilha do Amor, a lagoa de Tatajuba e a Barra dos Remédios, entre Bitupitá e Jericoacoara.</p></li>
       <li><small>O roteiro</small><b>Rota das Emoções</b><p>Jericoacoara, Delta do Parnaíba e Lençóis Maranhenses na mesma viagem. Bitupitá fica no caminho, entre Camocim e Parnaíba.</p></li>
     </ul>
   </div>
