@@ -7,7 +7,14 @@ const nextConfig = {
   // Para voltar à página antiga (src/app/page.tsx), remova este bloco.
   async rewrites() {
     return {
-      beforeFiles: [{ source: "/", destination: "/home.html" }],
+      beforeFiles: [
+        { source: "/", destination: "/home.html" },
+        // Versões traduzidas, geradas por scripts/i18n/build.py a partir do home.html
+        { source: "/en", destination: "/en.html" },
+        { source: "/fr", destination: "/fr.html" },
+        { source: "/es", destination: "/es.html" },
+        { source: "/it", destination: "/it.html" },
+      ],
     };
   },
 
